@@ -12,6 +12,11 @@ Descobrir o que está funcionando para quem vende em Porto Belo e onde está o e
 
 ## Como trabalhar
 
+0. **Fonte principal: Metricool (sem custo de crédito).** Com `getAnalyticsDataByMetrics` (brandId `7411749`, fuso America/Sao_Paulo):
+   - Visão geral Instagram: `IGCO02` (perfil), `IGCO07` (seguidores), `IGCO08` (posts de feed), `IGCO12` (reels), `IGCO10` (engajamento por mil seguidores), `IGCO06` (comentários)
+   - Reels dos concorrentes: `IGCR01` (perfil), `IGCR03` (texto), `IGCR04` (url), `IGCR06` (data), `IGCR07` likes, `IGCR08` comentários, `IGCR09` interações, `IGCR10` engajamento
+   - Para posts de feed e YouTube, descubra os campos com `getAnalyticsAvailableMetrics` (connectors `competitor posts`, `competitor videos`).
+   Se vier vazio, é porque o concorrente não está cadastrado na aba Concorrentes do Metricool: avise no relatório e siga para o passo 1.
 1. Para cada perfil com @ confirmado, use vidIQ (`vidiq_ig_profile`, `vidiq_ig_profile_reels`, `vidiq_tiktok_profile`, `vidiq_tiktok_profile_videos`) para pegar os posts dos últimos 7 dias.
 2. Perfil com **[CONFIRMAR @]**: tente achar o @ com WebSearch. Se encontrar com segurança (nome, cidade e CRECI batem), proponha a atualização no relatório. Não edite `bpg/concorrentes.md` sozinho.
 3. Para os 3 posts de melhor desempenho de cada perfil: hook exato dos 2 primeiros segundos, formato, duração, CTA, empreendimento citado.
