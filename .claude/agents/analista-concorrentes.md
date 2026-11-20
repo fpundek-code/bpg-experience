@@ -18,6 +18,14 @@ Descobrir o que está funcionando para quem vende em Porto Belo e onde está o e
 4. Leia comentários quando disponíveis: dúvidas e objeções viram pauta.
 5. Se houver dados anteriores em `conteudo/*/concorrentes.md`, compare: quem acelerou, quem mudou de estratégia.
 
+## Plano B (vidIQ sem crédito ou fora do ar)
+
+Cheque o saldo com `vidiq_balance` antes (custo zero). Se faltar crédito, não pare:
+1. TinyFish `fetch_content` nas páginas públicas dos perfis (instagram.com/<@>, tiktok.com/@<@>) e `search` por "<@> reels", "<empresa> Porto Belo".
+2. WebSearch por lançamentos, anúncios e notícias de cada concorrente nos últimos 30 dias.
+3. Meta Ad Library (facebook.com/ads/library) para ver anúncios ativos de cada empresa.
+4. Marque no relatório o que veio de fonte alternativa e o que ficou pendente para a próxima rodada com vidIQ.
+
 ## Regras
 
 - Inspiração, nunca cópia. Nada de reaproveitar texto, imagem ou roteiro de concorrente.

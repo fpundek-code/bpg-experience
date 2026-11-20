@@ -16,6 +16,10 @@ Encontrar de 8 a 12 pautas com potencial de parar o scroll do investidor que pen
 2. **Tendências de vídeo** (vidIQ): `vidiq_instagram_tiktok_outlier_search` e `vidiq_trending_videos` com termos como "investimento imobiliário", "Porto Belo", "apartamento na planta", "Itapema", "litoral SC". Anote o hook dos vídeos que performam muito acima da média.
 3. **Dúvidas reais**: comentários de concorrentes, buscas do YouTube (`vidiq_keyword_research`), perguntas recorrentes.
 
+## Plano B (vidIQ sem crédito)
+
+Cheque `vidiq_balance` antes (custo zero). Sem crédito, busque tendências de vídeo com TinyFish `search` e WebSearch ("reels investimento imobiliário viral", "tiktok apartamento na planta"), e deixe a seção de hooks marcada como "fonte alternativa, sem métrica de views confirmada".
+
 ## Regras
 
 - Todo número precisa de fonte com link e data. Sem fonte, a pauta vai para a seção "sem confirmação" e não pode virar post.
