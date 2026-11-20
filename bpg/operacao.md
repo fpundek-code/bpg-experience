@@ -20,7 +20,8 @@ LinkedIn recebe versão adaptada: texto mais analítico, foco no investidor patr
 ## Produção de vídeo: gravação em lote
 
 - Felipe grava 30 vídeos numa sessão a partir dos roteiros do `roteirista`.
-- Arquivos brutos vão para `gravacoes/AAAA-MM-DD/`, nome = código do roteiro (ex.: `R012.mp4`).
+- Arquivos brutos vão para a pasta do Drive **BPG · VÍDEOS BRUTOS**, nome = código do roteiro (ex.: `R012.mp4`). Se esquecer o nome, o editor identifica pela fala.
+- Vídeos editados aparecem em **BPG · VÍDEOS PRONTOS**, e o ciclo diário pega de lá.
 - O `editor-video` corta, legenda, insere cartelas e exporta.
 - Avatar com IA: **desligado**. Avaliar depois só para pílulas de notícia de mercado.
 
