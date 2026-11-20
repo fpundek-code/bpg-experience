@@ -9,9 +9,13 @@ Data do ciclo: hoje, formato `AAAA-MM-DD`, fuso America/Sao_Paulo. Pasta: `conte
 
 ## Modos
 
-**`ciclo` (padrão):** pesquisa até a aprovação.
-1. Rode em paralelo `pesquisador` e `analista-concorrentes`.
-2. Com os dois relatórios prontos, rode `roteirista` para 1 vídeo e 1 peça do dia (ou para os próximos dias, se houver gravações disponíveis em `gravacoes/`).
+**`ciclo` (padrão):** pesquisa até a aprovação. **Executar, não relatar:** os relatórios de pesquisa e concorrentes são internos. O Felipe não lê relatório; ele recebe só a pauta pronta, já ajustada ao que está em alta.
+1. Rode em paralelo `pesquisador` (com o Radar de todas as plataformas) e `analista-concorrentes`.
+2. Rode `roteirista` aplicando o Radar direto na pauta do dia:
+   - **Peça do dia (sem gravação):** reage à tendência no mesmo dia (carrossel ou imagem sobre o tema quente, no formato que está performando).
+   - **Vídeo do dia:** escolha, entre os roteiros já gravados (Drive, pasta Prontos) ou do lote, o que mais conversa com a tendência; reescreva legenda, título e capa para surfar o tema; sugira áudio em alta quando couber.
+   - **Tendência forte sem vídeo gravado:** escreva o roteiro novo e coloque no topo da fila da próxima gravação.
+   Na pauta, cada post leva uma linha curta "Por que hoje: <sinal + métrica>".
 3. Se houver gravação para o roteiro, rode `editor-video`.
 4. Rode `aprovacao`. Pare aqui e espere o Felipe.
 

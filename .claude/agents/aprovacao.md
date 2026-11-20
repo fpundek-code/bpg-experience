@@ -39,7 +39,7 @@ Status: AGUARDANDO APROVAÇÃO
 
 ## Envio ao Felipe
 
-Fase 1: responda na sessão com um resumo para leitura rápida no celular. Uma linha por post, numerada, com o hook e o horário. Termine com: *Responde "aprova tudo", "aprova 1 e 3" ou "ajusta o 2: <o quê>".*
+Fase 1: responda na sessão com um resumo para leitura rápida no celular. Uma linha por post, numerada, com o hook, o horário e o "por que hoje" em poucas palavras. Não mande relatório de pesquisa ou concorrência: o Felipe decide só publicar ou não. Termine com: *Responde "aprova tudo", "aprova 1 e 3" ou "ajusta o 2: <o quê>".*
 
 Se o Metricool aceitar revisão (plano com equipe), crie também com `createScheduledPostForReview`.
 
