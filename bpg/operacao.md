@@ -2,14 +2,16 @@
 
 ## Redes
 
-Instagram, TikTok, YouTube Shorts, LinkedIn, Facebook.
+Instagram, TikTok, YouTube Shorts, LinkedIn, Facebook e Google Meu Negócio.
 
 ## Frequência: 2 posts por dia
 
 | Slot | Formato | Vai para |
 |---|---|---|
 | **Vídeo do dia** | Vertical 9:16, 30 a 60 s, gravado pelo Felipe | Instagram Reels, TikTok, YouTube Shorts, Facebook Reels |
-| **Peça do dia** | Carrossel ou imagem com dado de mercado | Instagram, LinkedIn, Facebook |
+| **Peça do dia** | Carrossel ou imagem com dado de mercado | Instagram, LinkedIn, Facebook, Google Meu Negócio (só a capa) |
+
+**Google Meu Negócio:** objetivo é SEO local ("imobiliária Porto Belo" no Google e no Maps), não engajamento. Vai a capa da peça (imagem única) + texto curto de 300 a 600 caracteres, sem hashtag, citando Porto Belo e o bairro, com botão "Saiba mais" ou "Ligar". Pelo menos 3 posts por semana.
 
 Por que 2 e não 3: com 30 gravações em lote, 1 vídeo por dia rende um mês inteiro. Volume sem qualidade derruba alcance e autoridade. Subimos para 3 quando as métricas de retenção mostrarem fôlego.
 

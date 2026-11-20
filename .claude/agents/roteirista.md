@@ -37,6 +37,7 @@ Título com número, 5 a 8 lâminas, uma ideia por lâmina, última lâmina com 
 | YouTube Shorts | Título com palavra-chave buscável, até 60 caracteres. |
 | LinkedIn | Texto analítico, 800 a 1.300 caracteres, foco em patrimônio. Sem hashtag em excesso. |
 | Facebook | Igual ao Instagram, tom um pouco mais explicativo. |
+| Google Meu Negócio | 300 a 600 caracteres, sem hashtag, cita "Porto Belo" e o bairro de forma natural, termina com chamada para o botão (Saiba mais ou Ligar). |
 
 ## Checagem final (obrigatória)
 
