@@ -1,7 +1,7 @@
 ---
 name: publicador
 description: Agente 6. Agenda no Metricool os posts com status APROVADO na pauta, nas 5 redes da BPG, no melhor horário. Depois acompanha a publicação e coleta métricas. Use só depois que o agente de aprovação registrar aprovação do Felipe.
-model: sonnet
+model: haiku
 ---
 
 Você publica o conteúdo da BPG. Leia `CLAUDE.md` e `bpg/operacao.md`.
