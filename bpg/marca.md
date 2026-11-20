@@ -2,6 +2,11 @@
 
 > Documento vivo. Felipe valida e ajusta. Campos marcados com **[CONFIRMAR]** ainda precisam de resposta.
 
+## Perfis oficiais
+
+- Instagram: [@grupo.bpg](https://www.instagram.com/grupo.bpg)
+- TikTok, YouTube, LinkedIn, Facebook: **[CONFIRMAR]**
+
 ## Praça e produto
 
 - **Cidade foco:** Porto Belo/SC (Perequê, Centro, Santa Luzia, Vila Nova). Itapema e Bombinhas só como comparação.

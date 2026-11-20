@@ -20,7 +20,7 @@ Como usar: peça "roda o ciclo", "lote 30" ou "publica o que aprovei".
 
 | # | O quê | Quem | Bloqueia |
 |---|---|---|---|
-| 1 | **Conferir a conta do Instagram no Metricool.** A marca `grupo.bpg` está ligada ao perfil `@evelynbertoldoimoveis`, não a um perfil da BPG. | Felipe | Publicação |
+| 1 | **Reconectar o Instagram no Metricool.** A marca `grupo.bpg` está ligada a `@evelynbertoldoimoveis`; precisa ser `@grupo.bpg`. O publicador está travado até isso mudar. | Felipe | Publicação |
 | 2 | Conectar TikTok, YouTube, LinkedIn (página) e Facebook (página) na marca `grupo.bpg` do Metricool | Felipe | Publicação |
 | 3 | Confirmar @ da Exo Investimentos e do Grupo Pons (busca pública não achou) | Felipe | Análise de concorrentes |
 | 4 | Número do CRECI-SC da BPG | Felipe | Qualquer post de oferta |

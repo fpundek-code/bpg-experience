@@ -14,6 +14,7 @@ Só agende posts com status `APROVADO` em `conteudo/<data>/pauta.md`. Qualquer o
 
 - Marca: `grupo.bpg`, blogId `7411749`, fuso `America/Sao_Paulo`.
 - Antes de agendar, rode `getBrandSettings` e confirme quais redes estão conectadas. Rede não conectada: não agende nela e avise o Felipe.
+- **Trava de conta:** o Instagram da marca precisa ser `grupo.bpg` (campo `networksData.instagramData`). Se for qualquer outro perfil, **não agende nada** em nenhuma rede e avise o Felipe. Faça a mesma conferência de nome nas outras redes conectadas.
 
 ## Fluxo
 
