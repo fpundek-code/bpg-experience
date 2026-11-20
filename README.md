@@ -23,7 +23,7 @@ Como usar: peça "roda o ciclo", "lote 30" ou "publica o que aprovei".
 | 1 | ~~Reconectar o Instagram no Metricool~~ Feito em 20/11: Instagram e TikTok `grupo.bpg`, YouTube e Google Meu Negócio conectados | Felipe | OK |
 | 2 | Conectar **Facebook (página)** e **LinkedIn (página da empresa)** no Metricool | Felipe | Publicação nessas 2 redes |
 | 3 | Confirmar @ da Exo Investimentos e do Grupo Pons (busca pública não achou) | Felipe | Análise de concorrentes |
-| 4 | Número do CRECI-SC da BPG | Felipe | Qualquer post de oferta |
+| 4 | ~~Número do CRECI~~ CRECI 12025-J, achado na bio do @grupo.bpg | OK | OK |
 | 5 | Logo, cores e fontes da BPG | Felipe | Edição de vídeo |
 | 6 | Plano do Metricool tem revisão de equipe? | Felipe | Aprovação dentro do Metricool |
 | 7 | WhatsApp Business Platform: número dedicado + Business Manager verificado | Felipe | Aprovação por WhatsApp |

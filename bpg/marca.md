@@ -52,7 +52,7 @@ Qualquer conteúdo sobre esses empreendimentos é **peça de oferta**: CRECI, "p
 
 ## Compliance (inegociável)
 
-1. **CRECI da BPG** em toda peça que oferta imóvel: `CRECI-SC [NÚMERO]` **[CONFIRMAR número]**.
+1. **CRECI da BPG** em toda peça que oferta imóvel: `CRECI 12025-J` (fonte: bio do @grupo.bpg, lida em 20/11/2026).
 2. **Rentabilidade nunca é garantida.** Usar "estimativa", "histórico", "projeção", sempre com a fonte.
 3. **Preço e condição** só com data: "valores de [mês/ano], sujeitos a alteração".
 4. **Imagens de lançamento** são "perspectiva ilustrativa".
