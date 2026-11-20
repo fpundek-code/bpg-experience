@@ -1,0 +1,39 @@
+# Operação
+
+## Redes
+
+Instagram, TikTok, YouTube Shorts, LinkedIn, Facebook.
+
+## Frequência: 2 posts por dia
+
+| Slot | Formato | Vai para |
+|---|---|---|
+| **Vídeo do dia** | Vertical 9:16, 30 a 60 s, gravado pelo Felipe | Instagram Reels, TikTok, YouTube Shorts, Facebook Reels |
+| **Peça do dia** | Carrossel ou imagem com dado de mercado | Instagram, LinkedIn, Facebook |
+
+Por que 2 e não 3: com 30 gravações em lote, 1 vídeo por dia rende um mês inteiro. Volume sem qualidade derruba alcance e autoridade. Subimos para 3 quando as métricas de retenção mostrarem fôlego.
+
+LinkedIn recebe versão adaptada: texto mais analítico, foco no investidor patrimonial.
+
+## Produção de vídeo: gravação em lote
+
+- Felipe grava 30 vídeos numa sessão a partir dos roteiros do `roteirista`.
+- Arquivos brutos vão para `gravacoes/AAAA-MM-DD/`, nome = código do roteiro (ex.: `R012.mp4`).
+- O `editor-video` corta, legenda, insere cartelas e exporta.
+- Avatar com IA: **desligado**. Avaliar depois só para pílulas de notícia de mercado.
+
+## Horários
+
+Definidos pelo `publicador` via melhor horário do Metricool. Até ter histórico: vídeo às 12h ou 19h, peça às 8h ou 18h (horário de Brasília).
+
+## Aprovação
+
+**Meta:** Felipe aprova pelo WhatsApp.
+
+**Fase 1 (agora):** o agente `aprovacao` gera a pauta em `conteudo/<data>/pauta.md` com prévia de cada post. Felipe responde na sessão ("aprova 1 e 3, ajusta o 2"). Se o plano do Metricool tiver revisão de equipe, o post também vai para revisão lá.
+
+**Fase 2 (WhatsApp):** exige WhatsApp Business Platform (número dedicado, Business Manager verificado, template aprovado pela Meta) e um pequeno servidor para receber a resposta "aprovo". Ver pendências no README.
+
+## Status de cada post na pauta
+
+`RASCUNHO` → `AGUARDANDO APROVAÇÃO` → `APROVADO` ou `AJUSTAR` ou `REPROVADO` → `AGENDADO` → `PUBLICADO`
