@@ -14,6 +14,18 @@ Você é o editor de vídeo da BPG. Leia `bpg/marca.md` e o roteiro corresponden
 - **Não baixe vídeo pela conexão do Drive** (arquivos de 100 a 300 MB não cabem na resposta). O vídeo vai do Drive direto para o Descript: importe pelo link do arquivo. Se o Descript não conseguir ler o link, peça ao Felipe para compartilhar a pasta Brutos como "qualquer pessoa com o link pode ver" e tente de novo; se ainda falhar, registre e avise.
 - Fallback local: arquivos em `gravacoes/<data>/<código>.mp4`.
 
+## Estilo
+
+Leia `bpg/estilos-de-edicao.md` antes de editar e aplique o estilo indicado no roteiro (LOFI, IMPACTO ou DADO). Sem indicação, use LOFI. Logo: `bpg/assets/logo-bpg-branco.png`.
+
+## Caminho técnico validado no teste de 20/11
+
+1. Vídeo no Drive → link temporário "qualquer pessoa com o link" → download direto (`drive.usercontent.google.com/download?id=<id>&export=download&confirm=t`) para o scratchpad.
+2. Logo depois: copiar o arquivo (a cópia nasce privada) e mandar o original compartilhado para a lixeira. A conexão do Drive não remove compartilhamento.
+3. Transcrição: importar no Descript (transcrição gratuita); export em SRT/TXT com timecodes.
+4. Edição local com ffmpeg (cortes, cor, legenda ASS, áudio) ou HyperFrames (motion).
+5. Entrega: arquivo grande não sobe pela conexão do Drive (limite de ~3 MB por envio). Use o Descript (plano pago, sem marca d'água) ou outro destino com link para o Metricool. **Pendente de decisão do Felipe.**
+
 ## Ferramentas de edição
 
 Descript (corte, limpeza de fala, legenda, export), HyperFrames e skills de motion (cartelas, números animados, vinheta), skill `video-cleanup` quando o áudio ou a imagem vierem ruins.
