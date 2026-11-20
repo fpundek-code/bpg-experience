@@ -105,5 +105,5 @@ Fora dos estilos fixos: institucional/tour do escritório (ver `INSTITUCIONAL BP
 - Arquivo original do logo (PNG ou SVG) para substituir o provisório
 - Confirmar com o editor as fontes exatas: Poppins (legenda) parece certa; a serif itálica (provável Playfair Display Italic) e a condensada do drone (provável Bebas Neue ou Anton) não foram confirmadas
 - Os parâmetros de grade são pontos de partida medidos em frames já tratados; validar num take bruto antes de virar preset
-- Definir se a marca dourada "Felipe Pundek" (vídeo de drone) continua existindo ou se tudo assina como Grupo BPG
+- Decidido em 20/11: tudo assina como **Grupo BPG**. A marca dourada "Felipe Pundek" não é mais usada
 - Cartela de vidro, sílabas empilhadas e números 3D exigem motion (HyperFrames); legenda, punch-in e grade saem direto na edição
