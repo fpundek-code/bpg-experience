@@ -123,3 +123,17 @@ Hooks candidatos para **teste** (são hipóteses minhas a partir das pautas, **n
 - **Plano Diretor, IPTU, regras de Airbnb em Porto Belo e obras públicas de Porto Belo**: duas buscas não trouxeram fonte relevante e recente (apenas aviso do SAMAE sobre desligamento de água em 4 e 5/11 por ligação de novo reservatório, lido só em trecho de busca em portobelo.sc.gov.br). Lacuna de pesquisa para o próximo ciclo; tentar o site da prefeitura e a Câmara de Vereadores.
 - **Valorização projetada de 20% em 12 meses (Poti S/A)** e **"imóvel valoriza 37% em três meses" (Itapema)**: declarações de incorporadoras/marketing. Não publicar como dado.
 - **Aluguéis sobem acima da inflação (EM, 16/11/2026)** e **Crédito imobiliário R$ 180,9 bi no 1S26 (Portas, 17/11/2026)**: vi só trechos de busca. Podem render pauta se abertos e confirmados.
+
+## Complemento: temporada em Porto Belo (adicionado em 20/11, a pedido do Felipe)
+
+| Fonte | Ocupação anual | Diária média (ADR) | RevPAR | Anúncios ativos |
+|---|---|---|---|---|
+| AirDNA (atualizado 05/07/2026) | 41% (+10,3% em 12 meses) | US$ 102 (-4,4% em 12 meses) | US$ 39 | 1.267 |
+| AirROI (relatório 2026) | 30,6% | US$ 118 | US$ 39 | n/d |
+
+Fontes: https://www.airdna.co/vacation-rental-data/app/br/santa-catarina/porto-belo/overview e https://www.airroi.com/airbnb-data/brazil/santa-catarina/porto-belo
+
+- Tipo: **estimativa de mercado** (scraping de anúncios, metodologias diferentes). Sempre citar a fonte e "média do mercado, não garantia".
+- Leitura para a P8: 41% de ocupação equivale a cerca de 150 noites por ano (30,6% equivale a cerca de 112). Fica abaixo das cerca de 174 noites do exemplo da P8, mas aquele exemplo usa premissas de BC (R$ 800 mil, diária R$ 450). O roteirista precisa refazer a conta com premissas de Porto Belo (diária em reais pelo câmbio da data, preço de studio da praça) antes de afirmar qualquer comparação.
+- Hook candidato (fato): "Em média, um Airbnb em Porto Belo fica vazio 59% do ano. O seu não precisa ser a média." (AirDNA, jul/2026)
+- Média esconde dispersão: unidade bem localizada e bem gerida fica muito acima. O ângulo consultivo é "o que separa o studio que aluga do que fica parado".

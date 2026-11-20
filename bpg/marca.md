@@ -44,6 +44,12 @@ Pilares de conteúdo:
 
 **Proibido:** "oportunidade imperdível", "últimas unidades" (se não for verdade comprovada), "sonho", "invista já", emojis em excesso, travessão, caixa alta gritando.
 
+## Empreendimentos que a BPG comercializa
+
+- **Lagom Perequê** (GT Home)
+
+Qualquer conteúdo sobre esses empreendimentos é **peça de oferta**: CRECI, "perspectiva ilustrativa", "valores de <mês/ano>, sujeitos a alteração". Nunca apresentar como "análise independente": a BPG vende o produto e diz isso com naturalidade. Dados vindos de release da incorporadora são citados como "segundo a incorporadora".
+
 ## Compliance (inegociável)
 
 1. **CRECI da BPG** em toda peça que oferta imóvel: `CRECI-SC [NÚMERO]` **[CONFIRMAR número]**.
