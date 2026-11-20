@@ -6,10 +6,12 @@ O `analista-concorrentes` lê esta lista todo ciclo. Status **[CONFIRMAR]** = a 
 
 | Empresa | @ Instagram | Status | Por que monitorar |
 |---|---|---|---|
-| Exo Investimentos | **[CONFIRMAR @]** | Não encontrada na busca pública com esse nome. Pode ser outra grafia. | Indicada pelo Felipe |
-| Grupo Pons | **[CONFIRMAR @]** | Não encontrada. Pode ser "Ponce", "Pontes" ou nome de marca diferente da razão social. | Indicada pelo Felipe |
-| Spell Negócios Imobiliários | **[CONFIRMAR @]** | Encontrada: anuncia alto padrão no Perequê | Disputa a mesma faixa |
-| Investe Porto Belo | **[CONFIRMAR @]** | Encontrada: foco em lançamentos na orla do Perequê | Mesmo produto e praça |
+| Exo Investimentos | @exoinvestimentos | Confirmado pelo Felipe | Prioridade 1 |
+| Grupo Pons | @grupopons | Confirmado pelo Felipe | Prioridade 1 |
+| Inex Imobiliária | @inex.imobiliaria | Confirmado pelo Felipe | Prioridade 1 |
+| Calebe Imóveis | @calebe_imoveis | Confirmado pelo Felipe | Prioridade 1 (corretor pessoa física: referência de marca pessoal) |
+| Spell Negócios Imobiliários | **[CONFIRMAR @]** | Achado na pesquisa: anuncia alto padrão no Perequê | Prioridade 2 |
+| Investe Porto Belo | **[CONFIRMAR @]** | Achado na pesquisa: foco em lançamentos na orla do Perequê | Prioridade 2 |
 
 ## Incorporadoras ativas na praça (fonte de pauta, não concorrentes)
 
