@@ -122,3 +122,121 @@ Não editei o arquivo. Propostas:
 Lacuna: preço por m² com fonte, Porto Belo contra Itapema e BC, que nenhum concorrente lido mostra.
 Ataque: série semanal de reel falado de 45 a 60 s, com gancho em número ("Porto Belo está R$ X por m² abaixo de Itapema. Por quê?") e cartela de dados com fonte e data.
 Fechamento: CTA para a análise do empreendimento, com CRECI e "valores de [mês/ano], sujeitos a alteração".
+
+---
+
+## Complemento Plano B (20/11)
+
+Coleta feita em 2026-11-20 sem gastar créditos do vidIQ. Fontes: TinyFish `fetch_content` (grade pública do Instagram e páginas de posts públicos), TinyFish `search` e navegador automatizado na Meta Ad Library (Brasil, anúncios ativos, busca por palavra-chave). Nenhum comentário foi lido além dos que aparecem na página pública do post. Métricas de plays e alcance **não estão disponíveis** por esse caminho: só likes e comentários visíveis. Tudo que não aparece abaixo ficou **não coletado**.
+
+### 1. Instagram: o que foi possível ler
+
+A grade pública do Instagram não expõe métricas por post, só o tipo (Clip = reel, Carousel). Seguidores de 20/11 pela página pública: Pons 5.509, Inex 5.231, Calebe 64,4 mil, Exo 11,3 mil. A diferença de poucas centenas para a tabela do panorama (vidIQ) vem da fonte e do horário; use a série do vidIQ como linha de base.
+
+| Perfil | Grade pública (itens visíveis) | Leitura |
+|---|---|---|
+| @grupopons | 10 itens: 7 reels, 3 carrosséis | Mix com mais carrossel que os outros |
+| @inex.imobiliaria | 9 reels visíveis na página de post | Reel como formato quase único |
+| @calebe_imoveis | 12 itens, todos reels | Só reel |
+| @exoinvestimentos | 12 itens: 11 reels, 1 carrossel | Só reel, na prática |
+
+Posts individuais lidos (datas e números da página pública, coletados em 20/11):
+
+| Perfil | Data | Post | Likes | Coment. | Legenda e tema |
+|---|---|---|---|---|---|
+| @calebe_imoveis | 13/11 | https://www.instagram.com/reel/Dfs-hkQt_c_/ (colab com @visornoticias) | 67 | 5 | Legenda: "Agora Foi !!!!". Trecho de busca indica oferta com "apenas 15% de entrada, saldo em até 140x direto com a imobiliária, avaliamos seu imóvel, aceitamos carro como entrada". Empreendimento: não identificado. |
+| @calebe_imoveis | 17/11 | https://www.instagram.com/reel/Df2fubussZw/ | 28 | 0 | Legenda: "Simplesmente imperdível !!!". Trecho de busca: apartamento a 130 m da praia do Perequê, Porto Belo. Empreendimento: não identificado. |
+| @calebe_imoveis | 07/11 (fora da janela de 7 dias) | https://www.instagram.com/reel/Dfc9vr3sjbS/ | 29 | 1 | Trecho de busca fala de qualificação de obras e engenharia. |
+| @inex.imobiliaria | 18/11 | https://www.instagram.com/reel/Df5cz4DoJqA/ (colab com @joaoaugustow_) | 20 | 2 | "Inex sendo exemplo em liderança! Seguimos pisando fundo no acelerador". Institucional, sem empreendimento. |
+| Corretora da Inex Porto Belo (@loriane_cardoso_sc) | 14/11 | https://www.instagram.com/reel/DfvPTWgsoBz/ | 11 | 1 | Divulga a **Reskatrin Empreendimentos** (litoral catarinense), assinatura "Inex Imóveis, Porto Belo SC". Texto genérico, sem preço. |
+| @grupopons | não coletado | Nenhum post do perfil oficial com métricas foi acessível | n/d | n/d | n/d |
+
+Sinais indiretos de Pons (posts de terceiros que citam o grupo, não são do perfil oficial):
+- 16/11, corretor @jacir_corretor: "60 milhões em VGV em apenas 1 ação de vendas", Grupo Pons com **PH Empreendimentos, projeto Dubai Mall** (Porto Belo/Itapema/BC nas hashtags). Link: https://www.instagram.com/p/Df0E-CPEg9V/ (0 likes e 0 comentários na leitura, post novo). Afirmação de VGV é do corretor, não verificada.
+- 26/10, corretor @lindembergpessoa.imoveis: recrutamento para o Grupo Pons ("Mude de pista, vem pro @grupopons"). 17 likes.
+
+O que isso diz: Pons usa a marca de máquina de vendas e recrutamento de corretores como conteúdo, e o empreendimento que aparece é o Dubai Mall (PH). Pons ainda está sem leitura direta dos próprios posts.
+
+Calebe: dois reels na semana, 28 a 67 likes e 0 a 5 comentários para 64,4 mil seguidores. É engajamento baixo para a audiência (isso é leitura dos números acima, sem alcance). Legendas de uma frase, sem nome de empreendimento e sem CTA no texto. Há uma pergunta de público no reel de 13/11: um morador de apartamento de 3 suítes pergunta se dá para migrar para 2 suítes (demanda de troca/downsizing, que ninguém responde com conteúdo).
+
+Hook falado dos 2 primeiros segundos, duração e CTA falado: **não coletado** em nenhum dos perfis (exige vidIQ `vidiq_watch_shortform_content`).
+
+### 2. Anúncios ativos (Meta Ad Library, Brasil, 20/11)
+
+Método: busca por palavra-chave com filtro "ativos". A biblioteca carregou sem bloqueio ou captcha pelo navegador automatizado; o acesso direto por `fetch_content` retornou 403. A busca por palavra-chave pode trazer anúncios de terceiros que citam o termo e perder anúncios de páginas com outro nome. Os totais abaixo são o que a página mostrou, não auditoria completa. Nenhum dado de gasto, alcance ou impressões foi lido (a biblioteca não mostra isso para anúncios comerciais).
+
+**@exoinvestimentos: 3 anúncios ativos**
+
+| Início | Plataformas | Conteúdo | Empreendimento | CTA |
+|---|---|---|---|---|
+| 17/11 | Facebook | "Itapema vai ter cinema de novo. E esse é só um dos motivos." Vídeo | Garden Open Mall (Meia Praia, Itapema) | "Siga a Exo" |
+| 17/11 | Facebook e Instagram | "Cinco endereços, cinco jeitos diferentes de morar bem na nossa região." Vídeo | Institucional, região | "Fale com a gente pelo link na bio" |
+| 10/10 | Facebook e Instagram | Apartamento frente mar em BC, 185 m², 3 suítes + 1 dependência, 2 vagas, mobiliado, **R$ 6.800.000**. Impressões baixas | Não nomeado | "Learn more" (formulário, receba os detalhes) |
+
+Leituras: (a) o anúncio 2 é o **mesmo conteúdo do reel orgânico de 13/11 (DfshjUCJJpF)**, impulsionado 4 dias depois: a Exo está testando no orgânico e pagando o que performa; (b) o anúncio 1 impulsiona o Garden Open Mall, que também estava no orgânico; (c) é o único anúncio de toda a coleta com **preço explícito** (R$ 6,8 milhões; por conta minha, cerca de R$ 36,8 mil por m², arredondado, sem fonte além do anúncio) e é de BC, não de Porto Belo. Nenhum dos 3 é de Porto Belo.
+
+**@grupopons: 3 anúncios ativos na página** (a busca indicou cerca de 7 resultados; o restante não ficou visível)
+
+| Início | Anunciante | Conteúdo | CTA |
+|---|---|---|---|
+| 09/11 | Paulo Pons Imóveis (3 versões do mesmo vídeo) | "Confia no processo. A vida recompensa quem acredita." Motivacional | Enviar mensagem no WhatsApp |
+| 12/11 | Paulo Pons Imóveis com GPI Imóveis | "Você não vai alcançar resultados diferentes fazendo sempre as mesmas coisas. Vender é uma habilidade..." Treinamento de vendas | Visitar perfil |
+| 23/05 a 29/05 (inativo) | @everton_lima_imoveis | "Exclusividade não está no imóvel. Está no momento de entrada." #portobelosc #grupopons | Visitar perfil |
+
+Leitura: o anúncio de Pons **não vende imóvel, vende marca pessoal do CEO e recrutamento/treinamento de corretores**. Nenhum empreendimento nomeado nos anúncios ativos. O Dubai Mall (PH) aparece só no orgânico de terceiros.
+
+**@inex.imobiliaria: 8 anúncios ativos**, todos Facebook e Instagram, todos com CTA "Sign up" (formulário que entrega fotos, valores e condições pelo WhatsApp). Início entre 24/09 e 19/11, 3 deles lançados nos últimos 7 dias (14/11, 17/11, 19/11).
+- Quase tudo é **Camboriú, não Porto Belo**: apartamento novo de 2 suítes no São Francisco de Assis (5 variações do mesmo anúncio), sobrado e casa térrea no Rio Pequeno, apartamento de 2 dormitórios com 2 por andar.
+- Texto descritivo de ficha técnica (m², vagas, churrasqueira), sem preço no texto lido e sem nome de empreendimento.
+- Leitura: Inex roda **captação de lead de imóvel de ticket menor por formulário**, com muita repetição do mesmo criativo. O discurso de "Campeã da Porsche" fica para o orgânico.
+
+**@calebe_imoveis: inconclusivo.** A busca por "calebe_imoveis" na biblioteca devolveu anúncios de terceiros (Construtora Concisa, consultor da Direcional) que não são do Calebe. Não confirmei nenhum anúncio ativo da página e **não posso afirmar que não há**: falta repetir a busca pelo nome da página ("Calebe Imóveis") e pelo ID da página. Pendente.
+
+### 3. Empreendimentos que cada um está empurrando (evidência desta rodada)
+
+| Perfil | Empreendimento ou tema | Onde aparece |
+|---|---|---|
+| Exo | Garden Open Mall (Itapema), regiões de BC, apartamento frente mar BC | Anúncios e orgânico |
+| Pons | Dubai Mall (PH Empreendimentos) | Orgânico de corretor do grupo (16/11) |
+| Inex | Imóveis prontos de ticket menor em Camboriú; Reskatrin (via corretora de Porto Belo) | Anúncios e orgânico de corretora |
+| Calebe | Oferta com 15% de entrada e parcelas diretas (não identificado qual); apartamento no Perequê a 130 m da praia | Orgânico (trecho de busca) |
+
+Observação de contexto de mercado (notícias de 17/11, não é concorrente): Lagom Perequê (GT Home) anunciou mais R$ 700 milhões em VGV, e o Porto Belo Outlet inaugurou expansão de R$ 50 milhões em 09/11. São pauta para nós, com fonte primária a conferir antes de citar.
+
+### 4. Objeções e dúvidas do público (somente o que apareceu)
+
+- Calebe, reel 13/11: "tenho apartamento de 3 suítes, quero migrar para 2 suítes, tem como ajudar?" Dúvida de troca/downsizing e avaliação do imóvel atual como parte do pagamento.
+- Demais comentários lidos são elogios e emojis (sem valor de pauta). Reels de Inex, Pons e Calebe têm 0 a 5 comentários: a conversa continua fora da vista, em DM e WhatsApp.
+- Pista indireta: Calebe e a corretora de Porto Belo oferecem entrada baixa e parcela direta (15% de entrada, até 140x). O público compra sob a promessa de facilidade, mas ninguém explica o **custo total** dessa facilidade.
+
+### 5. Lacunas: o que mudou
+
+As 3 lacunas do corpo do relatório se mantêm e ganham evidência:
+1. **Preço por m² com fonte.** Reforçada: dos 14 anúncios ativos de Exo, Pons e Inex, só 1 tem preço (Exo, BC). Inex e Pons não colocam preço no texto. Ninguém publica preço de Porto Belo.
+2. **Risco e regularização.** Mantida: nenhuma peça lida fala de risco, prazo de obra ou o que checar. O anúncio de Pons é motivacional; o da Inex, ficha técnica.
+3. **Custo real de financiar direto com a construtora/imobiliária.** Reforçada pelo "15% de entrada, saldo em até 140x" do Calebe. Parcela direta longa merece conteúdo sobre correção (INCC/IPCA), saldo devedor e distrato.
+4. **Nova, a validar:** troca e migração de imóvel (comentário no reel do Calebe). Hipótese de uma peça.
+
+### 6. Atualizações sugeridas para `bpg/concorrentes.md` (não editei o arquivo)
+
+1. Acrescentar em "O que observar": "anúncios ativos na Meta Ad Library (quantidade, início, CTA, preço no texto)". A biblioteca funciona pelo navegador automatizado do TinyFish com proxy BR, não por fetch direto.
+2. Inex: registrar que o foco pago é Camboriú e ticket menor, e que existe a filial Porto Belo com corretores próprios (@loriane_cardoso_sc), fonte de sinal sobre Porto Belo. Confirmar com Felipe se vale monitorar.
+3. Pons: registrar que os anúncios são de marca pessoal do CEO (páginas "Paulo Pons Imóveis" e "GPI Imóveis"), não do perfil @grupopons. Para anúncios, buscar por essas páginas.
+4. Calebe: anotar o parceiro @visornoticias nas colabs e refazer busca de anúncios por nome da página.
+5. Mantém-se as propostas do corpo do relatório (Spell com @spellnegociosimobiliarios a validar CRECI 6941-J; Investe Porto Belo segue **[CONFIRMAR @]**).
+
+### 7. Pendências para a rodada com vidIQ (a partir de 07/12)
+
+- Plays, hook falado e duração dos 3 melhores reels de Pons, Inex e Calebe.
+- Comentários dos top posts (`vidiq_instagram_comment_list`).
+- Anúncios do Calebe por nome da página; anúncios das páginas de Pons por ID; videos dos anúncios para ver hook.
+- TikTok dos 4 perfis (não consultado).
+
+---
+
+**O que mudou na leitura da concorrência**
+1. Exo impulsiona o que já funcionou no orgânico (o reel de 5 endereços virou anúncio 4 dias depois) e só anuncia fora de Porto Belo; o preço aparece só no anúncio de BC (R$ 6,8 milhões).
+2. Pons não anuncia empreendimento: o pago é marca do CEO e treinamento de corretores, e o produto (Dubai Mall) só aparece em orgânico de terceiros.
+3. Inex é a que mais roda anúncio (8 ativos), mas é Camboriú, ticket menor, formulário e criativo repetido; o orgânico dela é institucional.
+4. Calebe, com 64,4 mil seguidores, teve 28 a 67 likes por reel e legendas de uma frase; audiência grande, conversa fraca, e oferta de entrada baixa e parcela longa sem explicar o custo.
+5. Ninguém publica preço de Porto Belo nem fala de risco: a lacuna de dados com fonte ficou mais forte, e entrou uma nova (troca de imóvel).
