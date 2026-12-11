@@ -1363,7 +1363,7 @@ Padrão visual até a identidade da BPG ser confirmada: fundo neutro claro, núm
 2. "O que mudou": Bradesco 11,99% para 15% + TR (26/10) | Itaú mínima 12,95% (29/10) | Santander a partir de 12,49% (30/10). Rodapé: "Fonte: g1, 30/10/2026."
 3. "A conta": R$ 400 mil, 360 meses, Price. 11,99% = R$ 3.924 | 12,49% = R$ 4.061 | 12,95% = R$ 4.188 | 15% = R$ 4.758. Rodapé: "Simulação ilustrativa. Taxa anual efetiva. Não inclui TR, seguros e tarifas."
 4. "E a Selic?": "13,75%. O Copom manteve a taxa em 09/12 e não deu data para voltar a cortar." Rodapé: "Fonte: Seu Dinheiro e Forbes, 09/12/2026." (atualizado em 11/12)
-5. "Quem comprou na planta": "A taxa que vale é a do dia da entrega, não a do contrato."
+5. "Na planta, o banco espera.": "Durante a obra, você paga direto à construtora, sem juros de banco. O banco só entra na entrega das chaves."
 6. CTA: "Simule em 3 bancos. Compare o CET. Peça análise de crédito antes da chave." / "Comente PLANILHA e nós te mandamos a simulação com o seu valor."
 
 **Legendas**
