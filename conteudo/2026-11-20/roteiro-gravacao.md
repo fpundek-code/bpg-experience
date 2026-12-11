@@ -34,7 +34,7 @@ Setup: mesa com notebook/tela mostrando a fonte de cada vídeo, luz LED com soft
 
 | Ordem | Código | Título curto | Posição | Duração | Observação de set |
 |---|---|---|---|---|---|
-| 1 | R001 | A parcela ficou R$ 834 mais cara | sentado | 55 s | Close extra na frase "R$ 834 a mais por mês" |
+| 1 | R001 | Juros a 15%: na planta, o banco espera | sentado | 55 s | Close extra na frase "R$ 834 a mais por mês" |
 | 2 | R005 | 107 noites para empatar | em pé, quadro branco | 58 s | Escrever "107" no quadro aos 30 s; gravar inserto em close |
 | 3 | R004 | Compare CET, não taxa | em pé ao lado da tela | 45 s | Aponta para a cartela (deixar espaço à direita) |
 | 4 | R013 | 41% ou 30,6%? | sentado | 45 s | Tela dividida na edição; olhar para a câmera |
@@ -43,8 +43,8 @@ Setup: mesa com notebook/tela mostrando a fonte de cada vídeo, luz LED com soft
 | 7 | R009 | Série m², ep. 3 | sentado | 50 s | Série |
 | 8 | R010 | Série m², ep. 4 | sentado | 48 s | Série |
 | 9 | R011 | Série m², ep. 5 | sentado, calculadora na mão | 52 s | Série; inserto da calculadora |
-| 10 | R015 | Distrato: 4 perguntas | sentado, contrato na mesa | 55 s | Contrato modelo, sem nome ou dado real; inserto das mãos |
-| 11 | R017 | Registro de incorporação | sentado | 45 s | Inserto de documento genérico |
+| 10 | R015 | Planta do jeito certo: 4 respostas | sentado, contrato na mesa | 55 s | Contrato modelo, sem nome ou dado real; inserto das mãos |
+| 11 | R017 | Planta: a proteção do registro | sentado | 45 s | Inserto de documento genérico |
 | 12 | R023 | Os 5 filtros da BPG | sentado, plantas na mesa | 55 s | Inserto marcando checklist |
 | 13 | R019 | 2027: o que o setor admite | sentado | 50 s | |
 | 14 | R018 | "Vai valorizar quanto?" | sentado, close médio | 40 s | Tom de conversa, sem pressa |
@@ -73,7 +73,7 @@ Setup: câmera na mão estabilizada. Não enquadrar placa, tapume com logo ou no
 | Ordem | Código | Título curto | Posição | Duração | Observação de set |
 |---|---|---|---|---|---|
 | 21 | R024 | Visita de obra: 5 coisas | caminhando | 55 s | Um take por item (cronograma, canteiro, segurança, equipe, memorial) |
-| 22 | R014 | A taxa que vale é a da entrega | parado, obra desfocada atrás | 50 s | Plano médio |
+| 22 | R014 | Na planta, o tempo trabalha a seu favor | parado, obra desfocada atrás | 50 s | Plano médio |
 
 Insertos do bloco: estrutura, cronograma na parede (sem nome de empresa), detalhe de capacete.
 

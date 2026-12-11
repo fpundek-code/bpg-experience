@@ -75,47 +75,45 @@ Padrão em todas as peças com dado: fonte e data na cartela, em rodapé fixo. H
 
 ## VÍDEOS
 
-### R001 | A taxa subiu: a mesma parcela ficou R$ 834 mais cara
+### R001 | Juros a 15%: por que quem compra na planta sai na frente
 
-- **Status:** RASCUNHO
-- **Pilar:** Erros do comprador | **Persona:** investidor patrimonial e família de segunda moradia | **Pauta:** P1
+- **Status:** RASCUNHO (reescrito em 11/12/2026: tese da planta)
+- **Pilar:** Tese da planta | **Persona:** investidor patrimonial e família de segunda moradia | **Pauta:** P1
 - **Duração:** 55 s | **Cenário:** escritório, mesa com tela/notebook | **Figurino:** A (camisa social clara)
 - **Enquadramento:** plano médio, câmera na altura dos olhos, Felipe sentado inclinado para a frente. Corte para close na frase do número.
 
 **Hooks**
-1. "A mesma parcela ficou R$ 834 mais cara em duas semanas." **(melhor: número concreto e dor no bolso em 1 frase)**
-2. "Se você vai financiar a entrega do seu apartamento na planta, o banco acabou de mudar a sua conta."
-3. "15% ao ano. Essa é a nova taxa de um dos maiores bancos do país para financiar imóvel."
+1. "O banco subiu a parcela em R$ 834. Quem compra na planta não paga isso hoje." **(melhor: número concreto + virada a favor da planta)**
+2. "15% ao ano para financiar pronto. Na planta, o banco espera."
+3. "Com juros altos, a pergunta não é se você compra. É como você compra."
 
 **Texto falado**
-- [0 a 2 s] A mesma parcela ficou R$ 834 mais cara em duas semanas.
-- [2 a 8 s] No fim de outubro o Bradesco levou a taxa principal de 11,99% para 15% ao ano mais TR. Se você comprou na planta e vai passar o saldo para o banco na entrega, é a taxa da entrega que vale. Não a de quando você assinou.
-- [8 a 45 s] Fiz a conta. Financiamento de R$ 400 mil, 30 anos, tabela Price. A 11,99%, a parcela fica perto de R$ 3.924. A 15%, perto de R$ 4.758. São R$ 834 a mais por mês. Somando as 360 parcelas, passa de R$ 300 mil. E isso sem TR, sem seguro e sem tarifa, então a parcela real é maior. Não foi só um banco. O Itaú foi para 12,95%, o Santander para 12,49%. A Caixa, que tem 68% do mercado, disse que estuda subir. Ainda não subiu.
-- [45 a 55 s] O que eu faria: simular em pelo menos três bancos, comparar o custo efetivo total e não só a taxa, e pedir uma análise de crédito antes da entrega. Não no mês da chave.
-- [55 a 60 s] Comenta "parcela" que eu te mando essa simulação. **[CONFIRMAR: planilha pronta para envio]**
+- [0 a 3 s] O banco subiu a parcela em R$ 834. Quem compra na planta não paga isso hoje.
+- [3 a 10 s] No fim de outubro o Bradesco levou a taxa de 11,99% para 15% ao ano mais TR. Quem compra pronto e financia agora entra direto nessa taxa.
+- [10 a 38 s] Fiz a conta. R$ 400 mil, 30 anos, tabela Price. A 11,99%, perto de R$ 3.924. A 15%, perto de R$ 4.758. São R$ 834 a mais por mês, sem contar TR, seguro e tarifa. Na planta, a lógica é outra. Durante a obra você paga direto à construtora, parcelado, sem juros de banco, com o reajuste que está no contrato. O banco só entra na entrega das chaves.
+- [38 a 52 s] E esses anos de obra trabalham para você: dá para reforçar a entrada, chegar na chave devendo menos e, na entrega, escolher entre financiar o saldo, colocar para alugar e deixar o aluguel ajudar a pagar, ou vender.
+- [52 a 58 s] Comenta "planta" que eu te mando a simulação com o seu valor. **[CONFIRMAR: planilha pronta para envio]**
 
 **Cartelas**
-- 0 s: "+R$ 834/mês" grande, subtítulo "mesmo financiamento, outra taxa".
-- 12 s: tabela 2 linhas: "11,99% = R$ 3.924 | 15% + TR = R$ 4.758". Rodapé: "Simulação ilustrativa: R$ 400 mil, 360 meses, Price. Não inclui TR, seguros e tarifas."
-- 30 s: "Itaú 12,95% | Santander 12,49% | Caixa: estuda reajuste". Rodapé: "Fontes: g1, 30/10/2026; InfoMoney, 13/11/2026."
-- 47 s: checklist "3 bancos | CET | crédito antes da entrega".
+- 0 s: "+R$ 834/mês" grande, subtítulo "para quem financia pronto hoje".
+- 12 s: tabela 2 linhas: "11,99% = R$ 3.924 | 15% + TR = R$ 4.758". Rodapé: "Simulação ilustrativa: R$ 400 mil, 360 meses, Price. Não inclui TR, seguros e tarifas. Taxas: g1, 30/10/2026."
+- 28 s: "Na planta: parcelas direto à construtora | sem juros de banco | banco só na entrega".
+- 40 s: "Na chave: financia, aluga ou vende".
 
 **Legendas**
-- **Instagram:** Os números do vídeo são de uma simulação simples, e a parcela real vai ser maior: TR, seguro habitacional e tarifa entram na conta do banco. O ponto que pouca gente percebe é o prazo. Quem compra na planta em 2026 com entrega em 2028 ou 2029 vai financiar na taxa daquele momento, e ninguém sabe qual será. Por isso o fluxo de pagamento da obra precisa ter folga. Taxas: g1, 30/10/2026. Caixa: InfoMoney, 13/11/2026. #portobelo #imoveisportobelo #financiamentoimobiliario #imovelnaplanta
-- **TikTok:** Simulei o mesmo financiamento antes e depois da alta de outubro. #financiamentoimobiliario #imovelnaplanta #portobelo
-- **YouTube Shorts:** Juros do financiamento subiram: quanto muda a parcela
-- **LinkedIn:** Em três dias de outubro, três dos maiores bancos privados mudaram o preço do crédito imobiliário. Bradesco: de 11,99% para 15% ao ano mais TR (26/10). Itaú: mínima de 12,95% (29/10). Santander: a partir de 12,49% (30/10). A Caixa, com 68,2% da carteira, declarou que estuda reajuste.
+- **Instagram:** Com a Selic em 13,75% e o crédito imobiliário passando de 15% ao ano em um grande banco, quem compra pronto e financia hoje sente a conta na primeira parcela. Na planta, o período de obra é pago direto à construtora, com o reajuste previsto em contrato (CUB ou INPC + 1%, conforme o empreendimento), e o banco só entra na entrega. Simulação ilustrativa, sem TR, seguros e tarifas. Taxas: g1, 30/10/2026. Selic: Copom, 09/12/2026. #portobelo #imoveisportobelo #imovelnaplanta #financiamentoimobiliario
+- **TikTok:** Juros a 15%: na planta, o banco espera. #imovelnaplanta #financiamentoimobiliario #portobelo
+- **YouTube Shorts:** Juros altos: por que comprar na planta faz mais sentido
+- **LinkedIn:** Em três dias de outubro, três dos maiores bancos privados mudaram o preço do crédito imobiliário. Bradesco: de 11,99% para 15% ao ano mais TR (26/10). Itaú: mínima de 12,95% (29/10). Santander: a partir de 12,49% (30/10). Em 09/12, o Copom manteve a Selic em 13,75%.
 
-Para quem compra na planta, o efeito não é imediato, e é justamente aí que mora o risco. O contrato com a incorporadora é assinado hoje, mas o saldo é repassado ao banco na entrega, com a taxa daquele dia.
+Simulação ilustrativa: R$ 400 mil, 360 meses, Price, sem TR, seguros e tarifas. A 11,99%, cerca de R$ 3.924 por mês. A 15%, cerca de R$ 4.758. Diferença de R$ 834 mensais para quem financia hoje.
 
-Simulação ilustrativa: R$ 400 mil, 360 meses, Price, sem TR, seguros e tarifas. A 11,99%, cerca de R$ 3.924 por mês. A 15%, cerca de R$ 4.758. Diferença de R$ 834 mensais, ou 21%.
+A compra na planta tem outra estrutura de fluxo. Durante a obra, as parcelas são pagas diretamente à incorporadora, sem juros bancários, corrigidas pelo índice previsto em contrato. O financiamento, se houver, só começa na entrega. Esse intervalo permite reforçar a entrada, reduzir o saldo e decidir com calma o destino do imóvel: uso, locação ou venda.
 
-Três práticas que recomendo a quem está estruturando a compra: simular o repasse em pelo menos três instituições, comparar pelo CET e não pela taxa nominal, e montar o fluxo da obra com reserva para absorver uma taxa maior na entrega.
+Fontes: g1 (30/10/2026); Copom (09/12/2026).
+- **Facebook:** Os juros do financiamento subiram e quem compra pronto já sente na parcela: R$ 834 a mais por mês numa simulação de R$ 400 mil. Na planta, durante a obra você paga direto à construtora, sem juros de banco, e o banco só entra na entrega. No vídeo eu mostro a conta. Simulação ilustrativa. Taxas: g1, 30/10/2026. #portobelo #imoveisportobelo #imovelnaplanta
 
-Fontes: g1 (30/10/2026) e InfoMoney (13/11/2026).
-- **Facebook:** A parcela que você simulou quando assinou o contrato da planta pode não ser a que vai pagar na entrega. Neste vídeo eu refaço a conta com as taxas novas de outubro. É uma simulação simples: R$ 400 mil, 30 anos, sem TR, seguro e tarifa, então a parcela real é maior. A recomendação é a mesma para qualquer banco: simule em mais de um, compare o custo efetivo total e peça análise de crédito antes da entrega. Taxas: g1, 30/10/2026. Caixa: InfoMoney, 13/11/2026. #portobelo #imoveisportobelo #financiamentoimobiliario
-
-**Checagem:** hook passa no scroll (número + perda). Todo número tem fonte ou está rotulado como simulação. Sem promessa de rentabilidade. Não oferta imóvel. Sem travessão e sem clichê.
+**Checagem:** hook passa (número + virada). Taxas com fonte; simulação rotulada. Índice de reajuste não generalizado (CUB ou INPC + 1%, conforme o empreendimento). "O aluguel ajuda a pagar", nunca "paga". Sem promessa de valorização. Não oferta imóvel. Sem travessão.
 
 ---
 
@@ -641,87 +639,81 @@ Ambas as bases são estimativas construídas a partir de anúncios, com metodolo
 
 ---
 
-### R014 | A parcela que você simulou na assinatura não é a da entrega
+### R014 | Na planta, o tempo trabalha a seu favor
 
-- **Status:** RASCUNHO
-- **Pilar:** Erros do comprador | **Persona:** família de segunda moradia | **Pauta:** P1 (desdobramento)
+- **Status:** RASCUNHO (reescrito em 11/12/2026: tese da planta)
+- **Pilar:** Tese da planta | **Persona:** família de segunda moradia | **Pauta:** P1 (desdobramento)
 - **Duração:** 50 s | **Cenário:** obra (área externa, com tapume e estrutura ao fundo) | **Figurino:** C (camisa + capacete/colete)
 - **Enquadramento:** plano médio, obra desfocada atrás.
 
 **Hooks**
-1. "Você assina hoje, recebe a chave em 2029 e financia com a taxa de 2029. Qual é?" **(melhor: pergunta sem resposta, gera tensão real)**
-2. "O maior risco de comprar na planta não está na obra. Está no banco."
-3. "Quem comprou na planta em 2024 está descobrindo isso agora."
+1. "A maior vantagem de comprar na planta não é só o preço. É o tempo." **(melhor: contraintuitivo e abre a tese)**
+2. "Você não paga o apartamento inteiro. Paga até as chaves."
+3. "Quem compra pronto entra no banco hoje. Na planta, você chega preparado."
 
 **Texto falado**
-- [0 a 3 s] Você assina hoje, recebe a chave em 2029 e financia com a taxa de 2029. Qual é?
-- [3 a 8 s] Ninguém sabe. E é por isso que o fluxo de pagamento da planta precisa de folga.
-- [8 a 40 s] Na planta, você paga entrada e parcelas para a construtora durante a obra. Na entrega, o saldo vai para o banco. A taxa é a do dia do repasse, não a do dia do contrato. Em outubro, só um banco levou a taxa de 11,99% para 15%. Num saldo de R$ 400 mil, a parcela simulada pula de uns R$ 3.900 para uns R$ 4.750. Quem planejou a família no limite da primeira conta fica apertado.
-- [40 a 50 s] O que eu faria: simular o repasse com uma taxa mais alta que a de hoje, de propósito. Se a parcela ainda cabe, ótimo. Se não cabe, aumenta a entrada ou reduz o saldo financiado durante a obra.
-- [50 a 54 s] Salva para mostrar para quem vai comprar na planta com você.
+- [0 a 3 s] A maior vantagem de comprar na planta não é só o preço. É o tempo.
+- [3 a 10 s] Enquanto a obra anda, você paga direto à construtora, parcelado, sem juros de banco. O financiamento só entra na entrega.
+- [10 a 38 s] Esses dois, três anos são o seu espaço de manobra. Dá para reforçar a entrada com as intercaladas, amortizar, deixar o dinheiro das parcelas futuras aplicado até cada vencimento e chegar na chave devendo menos. E na entrega você escolhe: financia o saldo, quita, coloca para alugar e deixa o aluguel ajudar a pagar, ou vende.
+- [38 a 48 s] O que eu faço com cliente: monto o plano da obra já pensando na chave, e simulo o repasse com uma taxa um pouco acima da de hoje, de propósito, para ele chegar com folga.
+- [48 a 52 s] Salva e manda para quem vai comprar na planta com você.
 
 **Cartelas**
-- 3 s: linha do tempo "Assinatura 2026 | Obra | Chave 2029: taxa = ?" (2029 é exemplo).
-- 20 s: "11,99% para 15% + TR (Bradesco, 26/10/2026)". Rodapé: "Fonte: g1, 30/10/2026."
-- 28 s: "R$ 400 mil: cerca de R$ 3.924 para cerca de R$ 4.758/mês". Rodapé: "Simulação ilustrativa, 360 meses, Price, sem TR, seguros e tarifas."
-- 42 s: "Simule com taxa mais alta que a de hoje".
+- 3 s: linha do tempo "Assinatura | Obra: parcelas direto à construtora | Chave: financia, quita, aluga ou vende".
+- 12 s: "Durante a obra: sem juros de banco | reajuste previsto em contrato (CUB ou INPC + 1%, conforme o empreendimento)".
+- 40 s: "Chegue na chave devendo menos".
 
 **Legendas**
-- **Instagram:** Uma forma simples de testar o seu plano: refaça a simulação do repasse com 2 ou 3 pontos percentuais acima da taxa atual. Se a parcela ainda cabe no orçamento da família, o plano tem margem. Se não cabe, o ajuste se faz durante a obra, com mais entrada ou amortização, e não no mês da chave. Taxas: g1, 30/10/2026. #portobelo #imoveisportobelo #imovelnaplanta #segundamoradia
-- **TikTok:** Na planta, a taxa que vale é a da entrega. #imovelnaplanta #financiamento #portobelo
-- **YouTube Shorts:** Imóvel na planta: a taxa que vale é a da entrega
-- **LinkedIn:** Na compra de imóvel na planta, existe um descasamento de tempo que costuma ser subestimado. O contrato com a incorporadora é firmado hoje, mas o saldo devedor é repassado ao banco na entrega, frequentemente dois a três anos depois, à taxa vigente naquele momento.
+- **Instagram:** Na planta, o fluxo é seu aliado: entrada, parcelas e intercaladas direto à construtora durante a obra, e o banco só no fim, se você quiser. Com a renda fixa pagando alto, o dinheiro das parcelas futuras pode seguir aplicado até cada vencimento. Na entrega, três caminhos: morar, alugar ou vender. Simulações sob consulta, sempre ilustrativas. #portobelo #imoveisportobelo #imovelnaplanta #segundamoradia
+- **TikTok:** Na planta, você paga até as chaves. #imovelnaplanta #portobelo #investimentoimobiliario
+- **YouTube Shorts:** Imóvel na planta: o tempo trabalha a seu favor
+- **LinkedIn:** Na compra na planta, o período de obra funciona como uma janela de planejamento que o imóvel pronto não oferece.
 
-As mudanças de outubro de 2026 ilustram o risco. O Bradesco levou a taxa principal de 11,99% para 15% ao ano mais TR (g1, 30/10/2026). Em uma simulação ilustrativa de R$ 400 mil em 360 meses pela tabela Price, sem TR, seguros e tarifas, a parcela passa de cerca de R$ 3.924 para cerca de R$ 4.758.
+Durante a execução, entrada, parcelas e intercaladas são pagas diretamente à incorporadora, sem juros bancários, corrigidas pelo índice contratual (CUB ou INPC + 1%, conforme o empreendimento). O crédito bancário, quando utilizado, só é contratado na entrega.
 
-Para famílias que compram segunda moradia com orçamento planejado, recomendo um teste de estresse simples: simular o repasse com taxa dois a três pontos acima da atual. Se a parcela resultante compromete o orçamento, os ajustes possíveis, como aumentar a entrada, amortizar durante a obra ou reduzir o valor a financiar, precisam ser decididos no início, quando ainda há tempo e alternativas.
+Esse intervalo, normalmente de dois a três anos, permite reduzir o saldo, manter recursos aplicados até cada vencimento e chegar às chaves com opções: financiar, quitar, destinar à locação, com o aluguel ajudando a compor o pagamento do saldo, ou vender. Recomendo que o plano seja montado na assinatura, com simulação do repasse em cenário de taxa um pouco acima da atual.
+- **Facebook:** Quem compra na planta paga a construtora durante a obra, sem juros de banco, e só pensa no financiamento na entrega. No vídeo eu mostro como usar esse tempo para chegar na chave devendo menos e com três caminhos na mão: morar, alugar ou vender. #portobelo #imoveisportobelo #imovelnaplanta
 
-Gestão de risco na planta é, em boa parte, gestão do fluxo de pagamento.
-- **Facebook:** Quem compra na planta paga a construtora durante a obra e financia o saldo com o banco na entrega. A taxa que vale é a do dia da entrega, não a do dia da assinatura. No vídeo eu mostro com números por que isso importa e como se proteger. Taxas: g1, 30/10/2026. Simulação ilustrativa. #portobelo #imoveisportobelo #imovelnaplanta
-
-**Checagem:** hook passa. Taxas com fonte; parcela rotulada como simulação. "2029" usado como exemplo de prazo, sinalizado na cartela. Sem promessa. Não oferta imóvel. Gravação em obra: **[CONFIRMAR autorização da construtora e uso de EPI]**. Sem travessão.
+**Checagem:** hook passa. Sem número de mercado. Índice de reajuste não generalizado. "Ajuda a pagar", nunca "paga". Sem promessa. Não oferta imóvel. Gravação em obra: **[CONFIRMAR autorização da construtora e uso de EPI]**. Sem travessão.
 
 ---
 
-### R015 | Distrato: 4 perguntas antes de assinar a planta
+### R015 | Comprar na planta do jeito certo: 4 respostas antes de assinar
 
-- **Status:** RASCUNHO
-- **Pilar:** Erros do comprador | **Persona:** família de segunda moradia | **Pauta:** P6
-- **Duração:** 55 s | **Cenário:** escritório, contrato impresso na mesa | **Figurino:** A
+- **Status:** RASCUNHO (reescrito em 11/12/2026: tese da planta; dado de distrato removido)
+- **Pilar:** Tese da planta | **Persona:** família de segunda moradia | **Pauta:** P6
+- **Duração:** 50 s | **Cenário:** escritório, contrato impresso na mesa | **Figurino:** A
 - **Enquadramento:** plano médio, inserto de mãos folheando o contrato.
 
 **Hooks**
-1. "Se o banco negar o seu financiamento na entrega, o que acontece com o dinheiro que você já pagou?" **(melhor: medo concreto, pergunta que quase ninguém sabe responder)**
-2. "Distratos das grandes incorporadoras subiram 43% em um ano. Calma, tem contexto."
-3. "4 perguntas que eu faria antes de assinar qualquer contrato na planta."
+1. "Planta é a forma mais inteligente de entrar num imóvel. Com essas 4 respostas na mão." **(melhor: afirma a tese e entrega método)**
+2. "4 respostas que a gente pega antes de você assinar na planta."
+3. "Comprar na planta bem feito é assim."
 
 **Texto falado**
-- [0 a 3 s] Se o banco negar o seu financiamento na entrega, o que acontece com o dinheiro que você já pagou?
-- [3 a 10 s] Distrato é o nome disso, e ele voltou à notícia. Nas incorporadoras listadas na bolsa, os cancelamentos subiram 43% em um ano. Mas o salto veio principalmente do Minha Casa Minha Vida. Em São Paulo, a taxa está em 4,6%, longe dos 23,5% de 2016. Não é crise. É lembrete.
-- [10 a 45 s] Quatro perguntas antes de assinar. Uma: quanto eu perco se precisar desistir? Está no quadro-resumo do contrato. Duas: o crédito para o saldo foi pré-analisado? Dá para fazer antes de assinar. Três: se o banco aprovar menos do que o saldo, de onde sai a diferença? Precisa ter uma reserva ou um plano. Quatro: a incorporadora aceita outro banco ou outra forma de pagamento do saldo?
-- [45 a 55 s] O que eu faço com cliente: essas quatro respostas vão por escrito antes da assinatura. Não depois.
-- [55 a 58 s] Comenta "distrato" que eu te mando o checklist.
+- [0 a 3 s] Planta é a forma mais inteligente de entrar num imóvel. Com essas 4 respostas na mão.
+- [3 a 8 s] Preço de lançamento, parcela direto com a construtora, banco só na entrega. A vantagem é grande. E fica ainda maior quando o contrato está claro desde o início.
+- [8 a 40 s] Uma: qual o índice de reajuste das parcelas? CUB ou INPC mais 1%, depende do empreendimento. Duas: qual o cronograma e a data de entrega? Três: como fica o saldo na chave, e o crédito já foi pré-analisado? Dá para fazer antes de assinar. Quatro: o contrato permite repassar a unidade antes da entrega, se um dia você quiser vender?
+- [40 a 47 s] Na BPG, essas quatro respostas vão por escrito para o cliente antes da assinatura. É assim que a planta trabalha a seu favor.
+- [47 a 50 s] Comenta "checklist" que eu te mando.
 
 **Cartelas**
-- 5 s: "Distratos +43% em 12 meses (3T26, 11 incorporadoras listadas, puxado por MCMV)". Rodapé: "Fonte: Pipeline Valor, 17/11/2026."
-- 8 s: "SP: 4,6% em 12 meses x pico de 23,5% em 2016 (Secovi-SP)".
-- 12 s a 44 s: lista numerada das 4 perguntas.
-- 47 s: "Respostas por escrito, antes de assinar".
+- 3 s: "Preço de lançamento | parcela com a construtora | banco só na entrega".
+- 10 s a 38 s: lista numerada "1 índice de reajuste | 2 cronograma | 3 saldo e crédito | 4 repasse antes da entrega".
+- 42 s: "Respostas por escrito, antes de assinar".
 
 **Legendas**
-- **Instagram:** O quadro-resumo é a página que o contrato de compra na planta precisa trazer logo no início, com as condições principais, inclusive as de desistência. Leia essa página antes de todas as outras. O aumento dos distratos citado no vídeo é das 11 incorporadoras listadas analisadas, concentrado no Minha Casa Minha Vida, e não é dado de Porto Belo. Fonte: Pipeline Valor, 17/11/2026. #portobelo #imoveisportobelo #imovelnaplanta #distrato
-- **TikTok:** 4 perguntas antes de assinar contrato na planta. #distrato #imovelnaplanta #portobelo
-- **YouTube Shorts:** Distrato na planta: 4 perguntas antes de assinar
-- **LinkedIn:** Os contratos cancelados das 11 incorporadoras listadas na B3 analisadas somaram R$ 1,75 bilhão no terceiro trimestre de 2026, alta de 43% em um ano, puxada sobretudo por empresas do Minha Casa Minha Vida (Pipeline Valor, 17/11/2026). Em São Paulo, a taxa de distratos em 12 meses até agosto estava em 4,6%, contra o pico de 23,5% em 2016, segundo o Secovi-SP.
+- **Instagram:** O quadro-resumo é a primeira página do contrato de compra na planta e traz as condições principais: preço, índice de reajuste, prazo de entrega e regras de cessão. Com ele lido, você aproveita a planta por inteiro. Comente CHECKLIST e nós te mandamos a lista. #portobelo #imoveisportobelo #imovelnaplanta #lancamento
+- **TikTok:** 4 respostas para comprar na planta do jeito certo. #imovelnaplanta #lancamento #portobelo
+- **YouTube Shorts:** Comprar na planta: 4 respostas antes de assinar
+- **LinkedIn:** A compra na planta combina três vantagens que o imóvel pronto não oferece: preço de lançamento, pagamento direto à incorporadora durante a obra, sem juros bancários, e crédito apenas na entrega.
 
-O cenário não indica risco sistêmico, e o dado não se refere ao litoral catarinense nem ao médio e alto padrão. Mas é um bom momento para revisar o que o comprador na planta precisa saber antes de assinar.
+Para aproveitar essas vantagens com segurança, recomendamos documentar quatro pontos antes da assinatura: o índice de reajuste das parcelas (CUB ou INPC + 1%, conforme o empreendimento); o cronograma e a data prevista de entrega; o plano para o saldo, com pré-análise de crédito; e as regras de cessão, caso o comprador opte por repassar a unidade antes das chaves.
 
-Quatro pontos que recomendo documentar: as condições de desistência, previstas no quadro-resumo; a pré-análise de crédito para o saldo; o plano para cobrir eventual diferença entre o saldo devedor e o valor aprovado pelo banco; e a flexibilidade da incorporadora quanto à instituição financeira e à forma de pagamento do saldo.
+Com essas respostas por escrito, a decisão deixa de ser aposta e passa a ser planejamento.
+- **Facebook:** Comprar na planta é a forma mais inteligente de entrar num imóvel quando o contrato está claro. No vídeo eu mostro as 4 respostas que a gente pega antes de qualquer assinatura: reajuste, cronograma, saldo e repasse. #portobelo #imoveisportobelo #imovelnaplanta
 
-A maior parte dos distratos involuntários nasce de um descasamento entre o fluxo planejado na assinatura e as condições de crédito na entrega. Esse risco é gerenciável quando é tratado no início.
-- **Facebook:** E se o banco não aprovar o financiamento quando o seu apartamento na planta ficar pronto? No vídeo eu explico o que é distrato e as 4 perguntas que eu faria antes de assinar. O aumento recente dos distratos se concentrou nas incorporadoras do Minha Casa Minha Vida e não é dado de Porto Belo. Fonte: Pipeline Valor, 17/11/2026. #portobelo #imoveisportobelo #imovelnaplanta
-
-**Checagem:** hook passa. Dados com fonte e contexto (MCMV, não é Porto Belo, não é sistêmico), conforme ressalva da pesquisa. Tom consultivo, não alarmista. Não oferta imóvel. Sem travessão.
+**Checagem:** hook passa. Sem dado de mercado. Índice não generalizado. Cessão citada como possibilidade contratual, sem promessa de lucro. Não oferta imóvel. Sem travessão.
 
 ---
 
@@ -766,44 +758,43 @@ Os dados da AirDNA são estimativas de mercado com base em anúncios.
 
 ---
 
-### R017 | O documento que você precisa ver antes de assinar a planta
+### R017 | Na planta, a lei protege quem compra: o registro de incorporação
 
-- **Status:** RASCUNHO
-- **Pilar:** Erros do comprador | **Persona:** família de segunda moradia | **Pauta:** lacuna de concorrentes (risco e o que checar)
+- **Status:** RASCUNHO (reescrito em 11/12/2026: tese da planta)
+- **Pilar:** Tese da planta | **Persona:** família de segunda moradia | **Pauta:** lacuna de concorrentes (o que checar)
 - **Duração:** 45 s | **Cenário:** escritório | **Figurino:** A
 - **Enquadramento:** plano médio, inserto de uma matrícula/registro genérico (sem dados de empreendimento real).
 
 **Hooks**
-1. "Se o corretor não souber te dizer o número do registro de incorporação, para a conversa." **(melhor: regra clara, autoridade)**
-2. "Tem um documento que vem antes do contrato. Quase ninguém pede."
-3. "Comprar na planta sem ver esse registro é comprar promessa."
+1. "Quem compra na planta tem uma proteção que pouca gente conhece. Ela começa no cartório." **(melhor: segurança + curiosidade)**
+2. "Tem um documento que vem antes do contrato. E ele trabalha para você."
+3. "Planta com registro é compra com lastro."
 
 **Texto falado**
-- [0 a 3 s] Se o corretor não souber te dizer o número do registro de incorporação, para a conversa.
+- [0 a 3 s] Quem compra na planta tem uma proteção que pouca gente conhece. Ela começa no cartório.
 - [3 a 8 s] Pela lei, a incorporadora só pode vender unidade na planta depois de registrar a incorporação no cartório de imóveis.
-- [8 a 35 s] Esse registro tem o projeto aprovado, o memorial descritivo, a documentação do terreno e da empresa. É o que dá base jurídica para aquilo que está no folder. O número dele tem que aparecer no material de venda e no contrato. E você pode pedir a certidão no cartório para conferir.
-- [35 a 43 s] O que eu faço antes de aceitar vender um empreendimento: confiro o registro. Se não tem, eu não vendo. Simples assim.
-- [43 a 46 s] Salva e manda para quem está olhando lançamento.
+- [8 a 32 s] Esse registro reúne o projeto aprovado, o memorial descritivo, a documentação do terreno e da empresa. É o que dá base jurídica para o que está no folder. O número dele aparece no material de venda e no contrato, e você pode pedir a certidão no cartório. E muitos empreendimentos ainda adotam o patrimônio de afetação, que separa o dinheiro da obra do caixa da incorporadora.
+- [32 a 42 s] Na BPG, todo empreendimento que a gente vende tem o registro conferido antes de chegar até você.
+- [42 a 45 s] Salva e manda para quem está olhando lançamento.
 
 **Cartelas**
 - 3 s: "Registro de incorporação". Rodapé: "Lei 4.591/1964, art. 32."
 - 12 s: lista "projeto aprovado | memorial descritivo | terreno | empresa".
-- 25 s: "Peça a certidão no cartório de registro de imóveis".
+- 25 s: "Patrimônio de afetação: dinheiro da obra separado". Rodapé: "Lei 10.931/2004. Adesão varia por empreendimento."
+- 34 s: "BPG confere o registro antes de vender".
 
 **Legendas**
-- **Instagram:** O registro de incorporação é exigido pela Lei 4.591/1964 (art. 32) antes da venda de unidades na planta. Ele não garante que a obra vai ser entregue, mas garante que existe base documental e jurídica para o que está sendo vendido. Sem ele, não assine. Esta não é orientação jurídica individual; em caso de dúvida, consulte um advogado. #portobelo #imoveisportobelo #imovelnaplanta #lancamento
-- **TikTok:** Antes de comprar na planta, peça esse documento. #imovelnaplanta #lancamento #portobelo
-- **YouTube Shorts:** Imóvel na planta: confira o registro de incorporação
-- **LinkedIn:** Um item básico de diligência na compra de imóvel na planta continua sendo ignorado com frequência: o registro de incorporação.
+- **Instagram:** O registro de incorporação é exigido pela Lei 4.591/1964 (art. 32) antes da venda de unidades na planta, e o patrimônio de afetação (Lei 10.931/2004), quando adotado, separa os recursos da obra do caixa da incorporadora. São duas camadas de proteção que fazem da planta uma compra com lastro. Não é orientação jurídica individual. #portobelo #imoveisportobelo #imovelnaplanta #lancamento
+- **TikTok:** A proteção de quem compra na planta começa no cartório. #imovelnaplanta #lancamento #portobelo
+- **YouTube Shorts:** Imóvel na planta: a proteção do registro de incorporação
+- **LinkedIn:** A compra na planta conta com um arcabouço de proteção ao comprador que costuma ser pouco explorado na comunicação do setor.
 
-Pela Lei 4.591/1964 (art. 32), o incorporador só pode negociar unidades autônomas depois de arquivar no cartório de registro de imóveis a documentação da incorporação: título do terreno, projeto aprovado, memorial descritivo, certidões, entre outros. O número desse registro deve constar dos anúncios e do contrato.
+Pela Lei 4.591/1964 (art. 32), o incorporador só pode negociar unidades depois de arquivar no cartório de registro de imóveis a documentação da incorporação: título do terreno, projeto aprovado, memorial descritivo e certidões. O número desse registro deve constar dos anúncios e do contrato. Além disso, a Lei 10.931/2004 instituiu o patrimônio de afetação, que, quando adotado, segrega os recursos de cada empreendimento.
 
-O registro não elimina riscos de execução, como atraso ou alteração de cronograma, mas é a condição mínima para que o produto ofertado tenha lastro jurídico. É também um ponto de partida para checar quem é o incorporador, qual é o terreno e o que de fato foi aprovado.
+Na BPG, a conferência do registro é etapa obrigatória antes de comercializarmos qualquer produto. Não se trata de orientação jurídica individual.
+- **Facebook:** Comprar na planta tem uma proteção que começa no cartório: o registro de incorporação, exigido por lei antes da venda. No vídeo eu explico o que ele contém e como conferir. Base legal: Lei 4.591/1964, art. 32. Não é orientação jurídica individual. #portobelo #imoveisportobelo #imovelnaplanta
 
-Na prática, recomendo duas verificações antes de qualquer reserva: o número do registro no material de venda e a certidão correspondente no cartório. Quando essa informação não está disponível ou é tratada como detalhe, o comprador deve tratar isso como sinal de alerta. Não se trata de orientação jurídica individual.
-- **Facebook:** Antes de assinar a compra de um apartamento na planta, peça o número do registro de incorporação. A lei exige esse registro no cartório antes de a incorporadora vender as unidades. No vídeo eu explico o que ele contém e como conferir. Base legal: Lei 4.591/1964, art. 32. Não é orientação jurídica individual. #portobelo #imoveisportobelo #imovelnaplanta
-
-**Checagem:** hook passa. Única fonte é a lei, citada. Sem números de mercado. Não oferta imóvel. Aviso "não é orientação jurídica" incluído. Sem travessão.
+**Checagem:** hook passa. Fontes: leis citadas. Afetação descrita como "quando adotado". Sem números de mercado. Não oferta imóvel. Aviso jurídico incluído. Sem travessão.
 
 ---
 
@@ -822,27 +813,27 @@ Na prática, recomendo duas verificações antes de qualquer reserva: o número 
 **Texto falado**
 - [0 a 3 s] A pergunta que eu mais ouço é "vai valorizar quanto?". A minha resposta perde venda.
 - [3 a 8 s] Eu respondo: não sei. Ninguém sabe. E quem te garante um número está vendendo, não analisando.
-- [8 a 30 s] O que eu consigo te mostrar é o que já aconteceu, com fonte. Quanto o metro quadrado subiu em Itapema e BC no último ano, quanto se pagou por metro em Porto Belo no semestre, o que o mercado está comprando. E o que pode dar errado: taxa de juros, concorrência de unidades parecidas, atraso de obra. Com isso você decide. Eu te ajudo a decidir bem.
+- [8 a 30 s] O que eu consigo te mostrar é o que já aconteceu, com fonte. Quanto o metro quadrado subiu em Itapema e BC no último ano, quanto se pagou por metro em Porto Belo no semestre, o que o mercado está comprando. E o que eu olho para proteger a sua compra: incorporadora, localização, condição de pagamento e a diferença entre o preço de lançamento e o de um pronto parecido na região. Com isso você decide. Eu te ajudo a decidir bem.
 - [30 a 38 s] Prefiro perder uma venda com promessa do que ganhar um cliente que vai me cobrar por ela daqui a três anos.
 - [38 a 41 s] Segue se você prefere número com fonte.
 
 **Cartelas**
 - 10 s: "Histórico, com fonte. Nunca promessa."
 - 15 s: exemplos "Itapema +6,35% (FipeZAP, 12m até mai/2026) | Porto Belo R$ 14.712/m² vendido (DWV, 1º sem. 2026)". Rodapé: "Fontes: Folha do Estado SC, 10/11/2026; NSC Total, 27/07/2026."
-- 22 s: "Riscos: juros | concorrência | obra".
+- 22 s: "O que eu olho: incorporadora | localização | condição | lançamento x pronto".
 
 **Legendas**
-- **Instagram:** Projeções de valorização circulam o tempo todo, muitas vezes de quem vende o produto. Eu uso histórico com fonte e cenário de risco, e deixo a decisão com quem investe. Rentabilidade e valorização nunca são garantidas. #portobelo #imoveisportobelo #investimentoimobiliario #corretordeimoveis
+- **Instagram:** Projeções de valorização circulam o tempo todo, muitas vezes de quem vende o produto. Eu uso histórico com fonte e a lógica da compra na planta, e deixo a decisão com quem investe. Rentabilidade e valorização nunca são garantidas. #portobelo #imoveisportobelo #investimentoimobiliario #corretordeimoveis
 - **TikTok:** Vai valorizar quanto? Minha resposta honesta. #investimentoimobiliario #portobelo #imoveis
 - **YouTube Shorts:** Imóvel vai valorizar quanto? A resposta honesta
 - **LinkedIn:** A pergunta mais frequente no atendimento a investidores é sobre valorização futura. A resposta que dou, "não sei", costuma frustrar no primeiro momento.
 
 O mercado imobiliário do litoral catarinense tem farta oferta de projeções, muitas delas feitas por quem tem interesse direto na venda. Na mesma reportagem que trouxe os números de vendas de Porto Belo no primeiro semestre de 2026, por exemplo, um incorporador projetava valorização de 20% em 12 meses. É uma opinião legítima, mas não é dado.
 
-O que me parece honesto oferecer ao investidor é outra coisa: histórico com fonte e metodologia explícitas, como a variação de 6,35% do FipeZAP em Itapema nos 12 meses até maio de 2026 ou o metro quadrado médio vendido de R$ 14.712 em Porto Belo (DWV); leitura do que o mercado está de fato comprando; e um mapa de riscos, incluindo juros, concorrência entre unidades semelhantes e execução de obra.
+O que me parece honesto oferecer ao investidor é outra coisa: histórico com fonte e metodologia explícitas, como a variação de 6,35% do FipeZAP em Itapema nos 12 meses até maio de 2026 ou o metro quadrado médio vendido de R$ 14.712 em Porto Belo (DWV); leitura do que o mercado está de fato comprando; e os critérios que sustentam uma boa compra na planta: incorporadora, localização, condição de pagamento e distância entre preço de lançamento e preço de imóvel pronto comparável.
 
 Com essas três peças, a decisão é do investidor, e é mais bem informada. Valorização nunca é garantida, e tratá-la como certa é o primeiro erro de uma alocação patrimonial.
-- **Facebook:** "Vai valorizar quanto?" é a pergunta que eu mais ouço. No vídeo eu conto o que respondo e por que não faço promessa de valorização. O que eu mostro é histórico com fonte e os riscos de cada compra. Valorização nunca é garantida. #portobelo #imoveisportobelo #investimentoimobiliario
+- **Facebook:** "Vai valorizar quanto?" é a pergunta que eu mais ouço. No vídeo eu conto o que respondo e por que não faço promessa de valorização. O que eu mostro é histórico com fonte e o que faz uma compra na planta ser boa. Valorização nunca é garantida. #portobelo #imoveisportobelo #investimentoimobiliario
 
 **Checagem:** hook passa. Números com fonte. Projeção de 20% citada explicitamente como opinião (hook 3 não foi escolhido para não amplificar a promessa). Sem promessa. Não oferta imóvel. Sem travessão.
 
@@ -1023,7 +1014,7 @@ Do ponto de vista patrimonial, escolher pela régua do uso permanente costuma am
 **Texto falado**
 - [0 a 2 s] Eu recuso produto para vender. Esses são os 5 filtros.
 - [2 a 8 s] A BPG não vende apartamento. Ajuda você a tomar uma decisão de patrimônio. Então o filtro começa aqui, antes de chegar em você.
-- [8 a 45 s] Um: registro de incorporação no cartório. Sem ele, nem converso. Dois: histórico da incorporadora. Quantas obras entregou, com quanto de atraso. Três: preço por metro contra a média da cidade. Se está muito acima, preciso saber por quê. Se está muito abaixo, também. Quatro: para quem o produto serve. Studio para temporada, apartamento para família, cada um tem um comprador certo. Cinco: convenção e regras do condomínio, principalmente sobre locação.
+- [8 a 45 s] Um: registro de incorporação no cartório. Sem ele, nem converso. Dois: histórico da incorporadora. Quantas obras entregou e se entregou no prazo. Três: preço por metro contra a média da cidade. Se está muito acima, preciso saber por quê. Se está muito abaixo, também. Quatro: para quem o produto serve. Studio para temporada, apartamento para família, cada um tem um comprador certo. Cinco: convenção e regras do condomínio, principalmente sobre locação.
 - [45 a 52 s] Se o produto passa, eu vendo e digo que vendo. Se não passa, eu digo por quê. Isso é separar produto bom de produto bem vendido.
 - [52 a 56 s] Comenta "filtro" e me manda o empreendimento que você está olhando.
 
@@ -1038,7 +1029,7 @@ Do ponto de vista patrimonial, escolher pela régua do uso permanente costuma am
 - **YouTube Shorts:** Como analisar um lançamento imobiliário em 5 passos
 - **LinkedIn:** Uma imobiliária que se propõe a orientar decisões patrimoniais precisa de critério para dizer não. Compartilho os cinco filtros que aplicamos na BPG antes de aceitar comercializar um empreendimento em Porto Belo.
 
-Primeiro, registro de incorporação no cartório, condição legal para a venda na planta (Lei 4.591/1964, art. 32). Segundo, histórico de entrega da incorporadora, com atenção a prazos efetivos. Terceiro, preço por metro quadrado em relação à referência de mercado; em Porto Belo, a média das unidades novas vendidas no primeiro semestre de 2026 foi de R$ 14.712/m², segundo a DWV. Desvios relevantes, para cima ou para baixo, precisam ter explicação. Quarto, aderência do produto a um perfil de comprador claro. Quinto, convenção e regras de condomínio, especialmente quanto à locação de curta temporada.
+Primeiro, registro de incorporação no cartório, condição legal para a venda na planta (Lei 4.591/1964, art. 32). Segundo, histórico de entrega da incorporadora. Terceiro, preço por metro quadrado em relação à referência de mercado; em Porto Belo, a média das unidades novas vendidas no primeiro semestre de 2026 foi de R$ 14.712/m², segundo a DWV. Desvios relevantes, para cima ou para baixo, precisam ter explicação. Quarto, aderência do produto a um perfil de comprador claro. Quinto, convenção e regras de condomínio, especialmente quanto à locação de curta temporada.
 
 Os empreendimentos que comercializamos passam por esses filtros e são apresentados como oferta, com essa informação explícita. A distinção entre produto bom e produto bem vendido é o centro do nosso trabalho, e é a que mais protege o patrimônio de quem compra.
 - **Facebook:** Antes de um lançamento chegar até você pela BPG, ele passa por cinco filtros: registro de incorporação, histórico da incorporadora, preço por metro comparado com a média da cidade, para quem o produto serve e regras do condomínio. No vídeo eu explico cada um. Referência de m²: DWV, via NSC Total, 27/07/2026. #portobelo #imoveisportobelo #lancamento
@@ -1057,13 +1048,13 @@ Os empreendimentos que comercializamos passam por esses filtros e são apresenta
 **Hooks**
 1. "Em visita de obra eu não olho o decorado. Olho isso aqui." **(melhor: mudança de foco imediata, visual)**
 2. "5 coisas que eu checo numa obra e que nenhum folder mostra."
-3. "Obra bonita não é obra no prazo."
+3. "Na planta, você vê o seu imóvel nascer. Aproveita."
 
 **Texto falado**
 - [0 a 2 s] Em visita de obra eu não olho o decorado. Olho isso aqui.
 - [2 a 8 s] Visita de obra é a melhor prova do que está sendo entregue. Cinco coisas.
-- [8 a 45 s] Um: o cronograma na parede bate com o que eu vejo? Se diz que está na estrutura do décimo andar e está no quinto, tem pergunta. Dois: organização do canteiro. Obra suja e desorganizada costuma ter problema em outro lugar. Três: segurança. Todo mundo de capacete, guarda-corpo no lugar. Quatro: quantas pessoas trabalhando. Obra vazia em dia útil é sinal. Cinco: o que está pronto bate com o memorial? Material, acabamento, medidas.
-- [45 a 52 s] O que eu faria: pede para visitar a obra antes de assinar, e de novo no meio. Quem não deixa visitar já te respondeu.
+- [8 a 45 s] Um: o cronograma na parede bate com o que eu vejo? Se diz que está na estrutura do décimo andar e está no quinto, tem pergunta. Dois: organização do canteiro, que mostra a gestão da construtora. Três: segurança. Todo mundo de capacete, guarda-corpo no lugar. Quatro: o ritmo, quantas pessoas trabalhando. Cinco: o que está pronto bate com o memorial? Material, acabamento, medidas.
+- [45 a 52 s] Essa é uma vantagem de comprar na planta: você acompanha o seu imóvel sendo construído. Nos empreendimentos da BPG, a gente agenda a visita com você.
 - [52 a 56 s] Salva para a sua próxima visita.
 
 **Cartelas**
@@ -1074,11 +1065,9 @@ Os empreendimentos que comercializamos passam por esses filtros e são apresenta
 - **Instagram:** Visitar a obra com EPI e acompanhado da construtora é um direito que vale exercer. Leve o memorial descritivo impresso e compare com o que está sendo executado. #portobelo #imoveisportobelo #imovelnaplanta #visitadeobra
 - **TikTok:** O que eu olho numa visita de obra. #obra #imovelnaplanta #portobelo
 - **YouTube Shorts:** Visita de obra: 5 coisas para checar antes de comprar
-- **LinkedIn:** A visita de obra ainda é subutilizada como ferramenta de diligência por quem compra na planta. O decorado e o material de venda mostram o produto prometido; a obra mostra a capacidade de entrega.
+- **LinkedIn:** Acompanhar a obra é uma vantagem exclusiva de quem compra na planta, e ainda é pouco aproveitada. O decorado e o material de venda mostram o produto prometido; a obra mostra a capacidade de entrega.
 
 Cinco pontos que observo em toda visita. Coerência entre o cronograma informado e o estágio físico da obra. Organização do canteiro, que costuma refletir a gestão da construtora. Cumprimento de normas de segurança, indicador de disciplina operacional. Dimensão da equipe em dias úteis, sinal do ritmo efetivo. E aderência entre o que já foi executado e o memorial descritivo, em materiais, acabamentos e medidas.
-
-Nenhum desses itens, isoladamente, garante a entrega. Em conjunto, ajudam a formar um juízo mais fundamentado do que o que se forma a partir de renderizações e decorados.
 
 Recomendo às famílias que façam ao menos duas visitas: antes da assinatura e na metade da execução.
 - **Facebook:** Quando vou numa obra, o decorado é a última coisa que eu olho. No vídeo eu mostro os cinco pontos que checo para saber se a obra está andando bem: cronograma, canteiro, segurança, equipe e memorial descritivo. Vale para qualquer construtora. #portobelo #imoveisportobelo #imovelnaplanta
@@ -1234,14 +1223,14 @@ Orientação solar, andar, preço por metro quadrado e cronograma da fase são a
 **Texto falado**
 - [0 a 3 s] Eu vendo o Lagom Perequê. E tem três perfis de comprador para quem eu não recomendo.
 - [3 a 8 s] É um projeto grande, da GT Home, e segundo a incorporadora já passou de R$ 800 milhões vendidos. Mas não serve para todo mundo.
-- [8 a 38 s] Um: quem precisa do imóvel pronto logo. É masterplan em fases, e cada fase tem o seu cronograma. Dois: quem quer o menor tíquete possível para colocar no Airbnb. A nova fase é de 80 metros e 2 suítes, segundo a incorporadora. Para esse objetivo, um studio costuma fazer mais sentido. Três: quem compra sem reserva para a entrega. Se o saldo vai para o banco, a taxa do dia da chave pode ser maior que a de hoje.
+- [8 a 38 s] Um: quem precisa do imóvel pronto logo. É masterplan em fases, e cada fase tem o seu cronograma. Dois: quem quer o menor tíquete possível para colocar no Airbnb. A nova fase é de 80 metros e 2 suítes, segundo a incorporadora. Para esse objetivo, um studio costuma fazer mais sentido. Três: quem pensa só em poucos meses. A lógica da planta é o tempo da obra e o que vem depois da entrega.
 - [38 a 45 s] Se você não está em nenhum desses três, aí sim vale a conversa. E eu te mostro tudo com documento.
 - [45 a 48 s] Comenta "Lagom" que eu te chamo.
 
 **Cartelas**
 - 3 s (rodapé fixo): "Peça de oferta. BPG comercializa o Lagom Perequê (GT Home). CRECI 12025-J. Imagens: perspectiva ilustrativa."
 - 5 s: "Mais de R$ 800 mi vendidos | segundo a incorporadora".
-- 10 s a 36 s: "Não recomendo para: 1 quem precisa de pronto | 2 menor tíquete para temporada | 3 quem não tem reserva para a entrega".
+- 10 s a 36 s: "Não recomendo para: 1 quem precisa de pronto | 2 menor tíquete para temporada | 3 quem pensa só em poucos meses".
 - Rodapé de dados: "Fonte: release da incorporadora publicado em Estado de Minas, 17/11/2026."
 
 **Legendas**
@@ -1252,7 +1241,7 @@ Orientação solar, andar, preço por metro quadrado e cronograma da fase são a
 
 Segundo a incorporadora (Estado de Minas, 17/11/2026), o empreendimento já soma mais de R$ 800 milhões em vendas. Ainda assim, há perfis de comprador para os quais não o recomendamos.
 
-O primeiro é quem precisa do imóvel pronto no curto prazo: trata-se de um masterplan em fases, com cronogramas próprios. O segundo é o investidor cujo objetivo é o menor tíquete de entrada para locação de temporada; a nova fase tem unidades de 80 m² e duas suítes, e unidades compactas tendem a ser mais eficientes para esse fim. O terceiro é quem compra sem reserva para a entrega, considerando que o saldo financiado será contratado à taxa vigente no repasse.
+O primeiro é quem precisa do imóvel pronto no curto prazo: trata-se de um masterplan em fases, com cronogramas próprios. O segundo é o investidor cujo objetivo é o menor tíquete de entrada para locação de temporada; a nova fase tem unidades de 80 m² e duas suítes, e unidades compactas tendem a ser mais eficientes para esse fim. O terceiro é quem tem horizonte de poucos meses: a tese da planta se realiza ao longo da obra e depois da entrega.
 
 Explicitar limites de adequação é parte de uma venda responsável. Para os perfis aderentes, apresentamos planta, cronograma e condições com documentação.
 
@@ -1353,30 +1342,28 @@ Dois avisos. As regras dependem de regulamentação e podem mudar. E o tratament
 
 Padrão visual até a identidade da BPG ser confirmada: fundo neutro claro, número em destaque, uma ideia por lâmina, rodapé fixo com fonte e data em corpo pequeno. Google Meu Negócio recebe só a capa (lâmina 1) como imagem única.
 
-### C001 | +R$ 834 por mês: a mesma parcela depois da alta dos juros
+### C001 | +R$ 834 por mês para quem financia pronto. Na planta, a conta é outra
 
-- **Status:** RASCUNHO
-- **Formato:** carrossel, 6 lâminas | **Pilar:** Erros do comprador | **Persona:** família de segunda moradia e investidor patrimonial | **Pauta:** P1 | **Par com:** R001, R004, R014
+- **Status:** ARTE v4 PRONTA NO CANVA (refeita em 11/12/2026 com a tese da planta). Aguardando aprovação do Felipe.
+- **Formato:** carrossel, 6 lâminas | **Pilar:** Tese da planta | **Persona:** família de segunda moradia e investidor patrimonial | **Pauta:** P1 | **Par com:** R001, R014
 
 **Lâminas**
-1. Capa: "+R$ 834 por mês" / "o mesmo financiamento, antes e depois da alta de outubro". Rodapé: "Simulação ilustrativa. Fontes na lâmina 2."
-2. "O que mudou": Bradesco 11,99% para 15% + TR (26/10) | Itaú mínima 12,95% (29/10) | Santander a partir de 12,49% (30/10). Rodapé: "Fonte: g1, 30/10/2026."
-3. "A conta": R$ 400 mil, 360 meses, Price. 11,99% = R$ 3.924 | 12,49% = R$ 4.061 | 12,95% = R$ 4.188 | 15% = R$ 4.758. Rodapé: "Simulação ilustrativa. Taxa anual efetiva. Não inclui TR, seguros e tarifas."
-4. "E a Selic?": "13,75%. O Copom manteve a taxa em 09/12 e não deu data para voltar a cortar." Rodapé: "Fonte: Seu Dinheiro e Forbes, 09/12/2026." (atualizado em 11/12)
-5. "Na planta, o banco espera.": "Durante a obra, você paga direto à construtora, sem juros de banco. O banco só entra na entrega das chaves."
-6. CTA: "Simule em 3 bancos. Compare o CET. Peça análise de crédito antes da chave." / "Comente PLANILHA e nós te mandamos a simulação com o seu valor."
+1. Capa: "Selic 13,75%" / "+R$ 834 por mês" / "a mais para quem financia pronto hoje. Na planta, a conta é outra." Rodapé: "Simulação ilustrativa. Selic: Copom, 09/12/2026."
+2. "Comprando pronto": R$ 400 mil, 360 meses, Price. 11,99% = R$ 3.924 | 12,49% = R$ 4.061 | 12,95% = R$ 4.188 | 15% = R$ 4.758. Rodapé: "Simulação ilustrativa. Taxas: g1, 30/10/2026. Não inclui TR, seguros e tarifas."
+3. "Na planta, o banco espera.": "Durante a obra, você paga direto à construtora, sem juros de banco. O banco só entra na entrega das chaves."
+4. "Você não paga o apartamento inteiro." / "Só até as chaves." / "Na entrega, o aluguel ajuda a pagar o saldo. Ou você vende e realiza a valorização." Rodapé: "Depende de mercado, ocupação e das regras do contrato."
+5. "Dois tempos de valorização": 1º tempo, do lançamento à entrega | 2º tempo, depois da entrega | e no caminho, renda de aluguel. Rodapé: "Perspectiva, não promessa de rentabilidade. Valorização depende do mercado."
+6. CTA: "1. Entre no preço de lançamento. 2. Veja a condição até as chaves. 3. Planeje o saldo: aluguel ou venda." / "Comente PLANTA e nós te mandamos a simulação com o seu valor." + logo.
 
 **Legendas**
-- **Instagram:** Simulação com taxas de outubro para um financiamento de R$ 400 mil em 30 anos. A diferença entre a taxa antiga e a nova do Bradesco é de R$ 834 por mês, antes de TR, seguros e tarifas. Para quem compra na planta, o ponto é o prazo: a taxa que vai valer é a da entrega. Fontes: g1 (30/10/2026) e InfoMoney (13/11/2026). #portobelo #imoveisportobelo #financiamentoimobiliario #imovelnaplanta
-- **LinkedIn:** Simulação ilustrativa com as taxas de crédito imobiliário vigentes após as mudanças de outubro de 2026: financiamento de R$ 400 mil, 360 meses, tabela Price, sem TR, seguros e tarifas.
+- **Instagram:** ver `conteudo/2026-12-11/pauta.md` (legenda aprovável, keyword PLANTA).
+- **LinkedIn:** Com a Selic mantida em 13,75% (Copom, 09/12/2026) e o crédito imobiliário chegando a 15% ao ano mais TR em um grande banco (g1, 30/10/2026), quem compra pronto e financia hoje paga, numa simulação de R$ 400 mil em 360 meses, cerca de R$ 834 a mais por mês do que pagaria a 11,99%.
 
-A 11,99% (taxa anterior do Bradesco), a parcela é de cerca de R$ 3.924. A 12,49% (Santander), R$ 4.061. A 12,95% (Itaú), R$ 4.188. A 15% (nova taxa do Bradesco, mais TR), R$ 4.758. Entre o primeiro e o último cenário, R$ 834 por mês, ou 21%. Fonte das taxas: g1, 30/10/2026. A Caixa, com 68,2% do mercado, declarou estudar reajuste (InfoMoney, 13/11/2026).
+A compra na planta tem outra estrutura. Durante a obra, as parcelas são pagas à incorporadora, sem juros bancários, com reajuste contratual (CUB ou INPC + 1%, conforme o empreendimento). O crédito, se necessário, só começa na entrega. Na chave, o investidor pode destinar o imóvel à locação, com o aluguel ajudando a compor o pagamento do saldo, ou vendê-lo, capturando a diferença entre o preço de lançamento e o de um imóvel pronto, quando o mercado permitir. Simulação ilustrativa; valorização não é garantida.
+- **Facebook:** Juros altos pesam para quem financia pronto: R$ 834 a mais por mês numa simulação de R$ 400 mil. Na planta, você paga a construtora durante a obra, sem juros de banco, e só até as chaves. Depois, o aluguel ajuda a pagar ou você vende. Comente PLANTA. Simulação ilustrativa. Taxas: g1, 30/10/2026. #portobelo #imoveisportobelo #imovelnaplanta
+- **Google Meu Negócio:** Com juros altos, comprar na planta muda a conta: durante a obra as parcelas vão direto à construtora, sem juros de banco, e o financiamento só começa na entrega. A BPG simula com você imóveis na planta no Perequê, no Centro e em toda Porto Belo. Toque em Saiba mais.
 
-Para compradores na planta, o risco é de prazo: o saldo é financiado na entrega, à taxa do momento. Recomendo testar o plano de pagamento com taxas acima das atuais, comparar instituições pelo CET, não pela taxa nominal, e solicitar análise de crédito antes da entrega das chaves, quando ainda há tempo para ajustar entrada e saldo.
-- **Facebook:** Os juros do financiamento imobiliário subiram em outubro. Neste carrossel eu mostro, com uma simulação simples, quanto a mesma parcela mudou em cada banco. Se você comprou ou vai comprar na planta, vale entender por que a taxa da entrega é a que importa. Fontes: g1 (30/10/2026) e InfoMoney (13/11/2026). Simulação ilustrativa. #portobelo #imoveisportobelo #financiamentoimobiliario
-- **Google Meu Negócio:** Os juros do financiamento imobiliário subiram em outubro e a mesma parcela de um financiamento de R$ 400 mil pode ficar até R$ 834 mais cara por mês, em simulação ilustrativa sem TR, seguros e tarifas (taxas: g1, 30/10/2026). Se você está comprando apartamento na planta em Porto Belo, no Perequê ou no Centro, a BPG ajuda a simular o repasse em mais de um banco antes da entrega. Toque em Saiba mais.
-
-**Checagem:** título com número. Fonte em cada lâmina com dado. Simulação rotulada. Sem promessa. Não oferta imóvel. GMN: sem hashtag, cita Porto Belo e bairros, termina com o botão. Sem travessão.
+**Checagem:** título com número. Fonte em cada lâmina com dado. Simulação rotulada. Valorização como perspectiva. "Ajuda a pagar". Sem política. Sem travessão.
 
 ---
 
@@ -1466,31 +1453,27 @@ A ocupação média da cidade equivale a cerca de 150 noites pela AirDNA (41%) e
 
 ---
 
-### C005 | 5 perguntas antes de assinar a compra na planta
+### C005 | Comprar na planta do jeito certo: 5 respostas antes de assinar
 
-- **Status:** RASCUNHO
-- **Formato:** carrossel, 7 lâminas | **Pilar:** Erros do comprador | **Persona:** família de segunda moradia | **Pauta:** P6 + registro de incorporação | **Par com:** R015, R017
+- **Status:** RASCUNHO (reescrito em 11/12/2026: tese da planta; dado de distrato removido)
+- **Formato:** carrossel, 7 lâminas | **Pilar:** Tese da planta | **Persona:** família de segunda moradia | **Pauta:** P6 + registro de incorporação | **Par com:** R015, R017
 
 **Lâminas**
-1. Capa: "5 perguntas antes de assinar a planta" / "distratos subiram 43% nas grandes incorporadoras. Calma, tem contexto." Rodapé: "Pipeline Valor, 17/11/2026."
-2. "Contexto": "Alta puxada pelo Minha Casa Minha Vida. Em SP, distratos em 4,6% em 12 meses, contra 23,5% em 2016 (Secovi-SP). Não é dado de Porto Belo." Rodapé: "Pipeline Valor, 17/11/2026."
+1. Capa: "Comprar na planta do jeito certo" / "5 respostas que fazem a planta trabalhar a seu favor".
+2. "Por que planta": "Preço de lançamento | parcelas direto à construtora | banco só na entrega".
 3. "1. Qual é o registro de incorporação?" / "Exigido antes da venda. Lei 4.591/1964, art. 32."
-4. "2. Quanto eu perco se desistir?" / "Está no quadro-resumo do contrato."
-5. "3. O crédito do saldo foi pré-analisado?" / "Dá para fazer antes de assinar."
-6. "4. Se o banco aprovar menos, de onde sai a diferença?" e "5. A incorporadora aceita outro banco ou outra forma de pagar o saldo?"
-7. CTA: "Respostas por escrito, antes da assinatura. Salve e mande para quem vai comprar com você."
+4. "2. Qual o índice de reajuste?" / "CUB ou INPC + 1%, conforme o empreendimento."
+5. "3. Qual o cronograma e a data de entrega?"
+6. "4. Como fica o saldo na chave?" e "5. O contrato permite repassar antes da entrega?"
+7. CTA: "Comente CHECKLIST e nós te mandamos a lista completa." + logo.
 
 **Legendas**
-- **Instagram:** O aumento de distratos noticiado nesta semana é das incorporadoras listadas na bolsa e vem principalmente do Minha Casa Minha Vida. Não é dado de Porto Belo nem do médio e alto padrão. Mas as cinco perguntas valem para qualquer compra na planta. Fontes: Pipeline Valor (17/11/2026); Lei 4.591/1964. #portobelo #imoveisportobelo #imovelnaplanta #distrato
-- **LinkedIn:** Os contratos cancelados das 11 incorporadoras listadas na B3 analisadas somaram R$ 1,75 bilhão no terceiro trimestre de 2026, alta de 43% em um ano, concentrada em empresas do Minha Casa Minha Vida (Pipeline Valor, 17/11/2026). Em São Paulo, os distratos em 12 meses estavam em 4,6% até agosto, contra o pico de 23,5% em 2016, segundo o Secovi-SP.
+- **Instagram:** A planta reúne preço de lançamento, parcelas direto com a construtora e banco só na entrega. Com estas cinco respostas por escrito, você aproveita cada uma dessas vantagens. Base legal do registro: Lei 4.591/1964, art. 32. Comente CHECKLIST e nós te mandamos a lista. CRECI 12025-J. #portobelo #imoveisportobelo #imovelnaplanta #lancamento
+- **LinkedIn:** A compra na planta oferece vantagens estruturais: preço de lançamento, pagamento direto à incorporadora durante a obra e crédito bancário apenas na entrega. Cinco respostas, documentadas antes da assinatura, garantem que essas vantagens se convertam em resultado: o registro de incorporação (Lei 4.591/1964, art. 32); o índice de reajuste (CUB ou INPC + 1%, conforme o empreendimento); o cronograma; o plano para o saldo; e as regras de cessão antes da entrega.
+- **Facebook:** Comprar na planta do jeito certo: neste carrossel estão as cinco respostas que a BPG levanta antes de qualquer assinatura. Base legal: Lei 4.591/1964. #portobelo #imoveisportobelo #imovelnaplanta
+- **Google Meu Negócio:** Vai comprar apartamento na planta em Porto Belo? A BPG confere com você o registro de incorporação, o índice de reajuste, o cronograma, o plano para o saldo e as regras de repasse antes de qualquer reserva, no Perequê, no Centro, em Santa Luzia ou na Vila Nova. Toque em Ligar.
 
-Não há sinal de risco sistêmico, e o dado não se refere ao litoral catarinense. Ainda assim, é uma boa ocasião para revisar a diligência básica de quem compra na planta: confirmar o registro de incorporação (Lei 4.591/1964, art. 32); ler as condições de desistência no quadro-resumo; pré-analisar o crédito do saldo; planejar a cobertura de eventual diferença entre o saldo e o valor aprovado; e verificar a flexibilidade da incorporadora quanto à forma de pagamento do saldo.
-
-Respostas documentadas antes da assinatura reduzem a principal causa de distrato involuntário: o descasamento entre o fluxo planejado e o crédito disponível na entrega.
-- **Facebook:** Antes de assinar a compra de um apartamento na planta, faça estas cinco perguntas e peça as respostas por escrito. O aumento recente dos distratos se concentrou no Minha Casa Minha Vida e não é dado de Porto Belo, mas o cuidado vale para qualquer compra. Fontes: Pipeline Valor (17/11/2026); Lei 4.591/1964. #portobelo #imoveisportobelo #imovelnaplanta
-- **Google Meu Negócio:** Vai comprar apartamento na planta em Porto Belo? Antes de assinar, confirme o registro de incorporação, as condições de desistência no quadro-resumo, a pré-análise de crédito do saldo e o plano para a entrega. A BPG revisa esses pontos com você antes de qualquer reserva, no Perequê, no Centro, em Santa Luzia ou na Vila Nova. Toque em Ligar.
-
-**Checagem:** título com número. Fontes nas lâminas de dado. Contexto contra alarmismo explícito. Sem promessa. Não oferta imóvel. Sem travessão.
+**Checagem:** título forte. Lei citada. Índice não generalizado. Sem promessa. Não oferta imóvel. CTA institucional ("nós te mandamos"). Sem travessão.
 
 ---
 
