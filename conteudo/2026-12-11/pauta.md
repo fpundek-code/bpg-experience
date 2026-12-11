@@ -10,7 +10,7 @@
 
 | # | Peça | Hook ajustado | Redes | Horário sugerido | Status |
 |---|---|---|---|---|---|
-| 1 | C001 (carrossel) "+R$ 834 por mês" | "O mercado esperava Selic de 12,25% no fim de 2026. Fechou em 13,75%." | IG, FB, LinkedIn | 12/12 (sáb), 10h | AGUARDANDO APROVAÇÃO |
+| 1 | C001 (carrossel) "+R$ 834 por mês" | "O mercado esperava Selic de 12,25% no fim de 2026. Fechou em 13,75%." | IG (FB e LinkedIn quando conectados no Metricool) | 12/12 (sáb), 10h | TEXTO APROVADO pelo Felipe em 11/12 ("sim"). Arte em produção no Canva, aguarda ok da arte para agendar |
 | 2 | R004 (vídeo) "Não compare taxa. Compare CET" | "Juro parado em 13,75% até 2027: o que muda é qual banco você escolhe." | IG, TikTok, Shorts | Só depois de gravado | AGUARDANDO GRAVAÇÃO |
 
 ### Legenda C001 (Instagram)
@@ -22,3 +22,6 @@ Em janeiro, o mercado projetava a Selic em 12,25% no fim de 2026. Na última reu
 ## Bloqueios (inalterados)
 GitHub push 403, Metricool sem login, carrosséis sem arte, aprovação só pelo chat, nenhum vídeo gravado.
 Nada é agendado sem APROVADO do Felipe.
+
+## Registro
+- 11/12: Felipe conectou Metricool (IG, TikTok, YouTube, GMN) e GitHub. Respondeu "sim": aprova o post 1 e libera a arte no Canva. Lâmina 4 do C001 trocada de "E a Caixa?" (dado de 13/11) para "E a Selic?" (Copom 09/12).
