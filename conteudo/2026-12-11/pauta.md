@@ -10,7 +10,7 @@
 
 | # | Peça | Hook ajustado | Redes | Horário sugerido | Status |
 |---|---|---|---|---|---|
-| 1 | C001 (carrossel) "+R$ 834 por mês" | "+R$ 834 por mês para quem financia pronto. Na planta, a conta é outra." | IG (FB e LinkedIn quando conectados no Metricool) | 12/12 (sáb), 10h | Arte v4 refeita inteira com a tese da planta (11/12, pedido do Felipe): pronto x planta, só até as chaves, dois tempos de valorização, CTA PLANTA. Canva DAHdb0kopcM. Próximo passo: fotos de litoral e obra com gradiente em 3 lâminas. AGUARDA OK da arte e da legenda para agendar |
+| 1 | C001 (carrossel) "+R$ 834 por mês" | "+R$ 834 por mês para quem financia pronto. Na planta, a conta é outra." | IG (FB e LinkedIn quando conectados no Metricool) | 14/12 (seg), 10h (melhor horário Metricool; sábado tinha metade do público) | APROVADO pelo Felipe em 11/12 (arte v4 com lâmina 5 em cartões + legenda abaixo). Canva DAHdb0kopcM. AGENDADO no Metricool, post 464537796 |
 | 2 | R004 (vídeo) "Não compare taxa. Compare CET" | "Juro parado em 13,75% até 2027: o que muda é qual banco você escolhe." | IG, TikTok, Shorts | Só depois de gravado | AGUARDANDO GRAVAÇÃO |
 
 ### Legenda C001 (Instagram)
