@@ -35,3 +35,10 @@ Quem comentar recebe o entregável no direct. Abaixo do CTA, menor: "Grupo BPG".
 - `bpg/assets/logo-oficial-azul.png`: oficial sobre azul, para perfil e capas.
 - `bpg/assets/logo-oficial-preto.png`: oficial sobre preto (Google Meu Negócio).
 - `bpg/assets/logo-bpg-azul.png`: versão azul para fundo claro.
+
+## Fotos nas peças (Felipe, 11/12/2026)
+- Intercalar lâminas só de texto com lâminas com foto. Nunca em todas: em carrossel de 6, 2 ou 3 com foto.
+- Temas: obra subindo, terreno, imóvel na planta, litoral norte, praia, qualidade de vida, bem-estar.
+- Foto sempre por baixo de um gradiente azul da marca (#0B263E a #1A3A56), escuro onde tem texto e mais aberto onde a foto aparece. Rodapé e logo sempre sobre faixa escura.
+- Gradientes prontos no Canva: topo aberto MAHdcCs279k, base aberta MAHdcCxn3ls, faixa no meio-baixo MAHdcFrIcFo.
+- Preferir foto real (drone, obra, praia) do acervo da BPG. Foto gerada por IA só como reserva, sem pessoas em close e sem marca de terceiros.
