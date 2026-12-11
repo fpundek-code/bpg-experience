@@ -38,6 +38,24 @@ Pilares de conteúdo:
 3. **Erros do comprador:** entrada, fluxo de pagamento, INCC, distrato, localização ruim.
 4. **Vida em Porto Belo:** bairros, praia, infraestrutura, o que muda na cidade.
 5. **Bastidores e prova:** visitas de obra, entregas, clientes atendidos (com autorização).
+6. **Tese da planta (pilar principal, Felipe 11/12/2026):** comprar na planta é a forma mais inteligente de construir patrimônio. Peso maior que os outros pilares na pauta.
+
+### Tese da planta: argumentos e variações
+
+| Argumento | Ideia central | Variação de hook (exemplo) |
+|---|---|---|
+| Dois tempos de valorização | Preço de lançamento sobe durante a obra e de novo depois da entrega, com o bairro consolidando | "Na planta, o imóvel tem duas chances de valorizar. Pronto, só uma." |
+| Paga só até as chaves | Durante a obra o cliente paga entrada e parcelas; o saldo vira outra conversa na entrega | "Você não paga o apartamento inteiro. Paga até as chaves." |
+| O locatário paga o resto | Depois da entrega, o aluguel ajuda a pagar o saldo | "Na entrega, quem ajuda a pagar o seu apartamento é o inquilino." |
+| Vender na entrega | Opção de vender na entrega e realizar a valorização da obra | "Tem gente que compra na planta para nunca morar. E faz sentido." |
+| Juros altos favorecem a planta | Sem juros de banco durante a obra; o dinheiro das próximas parcelas continua aplicado | "Com a Selic a 13,75%, a planta joga a seu favor." |
+| Renda passiva | Locação de temporada ou anual depois da entrega | "Patrimônio que se paga enquanto você trabalha." |
+
+**Regras de compliance da tese (obrigatórias):**
+- Valorização sempre como perspectiva ou dado histórico com fonte e data (DWV, FipeZap, Secovi). Nunca prometer percentual futuro.
+- "O aluguel ajuda a pagar" e não "o aluguel paga": depende de ocupação, valor de locação e condição do saldo.
+- Venda na entrega: citar que depende de mercado e das regras de cessão do contrato da incorporadora.
+- Reajuste durante a obra varia por empreendimento (CUB, INPC + 1%). Não generalizar o índice.
 
 ## Tom de voz
 
