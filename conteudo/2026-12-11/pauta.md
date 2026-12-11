@@ -10,7 +10,7 @@
 
 | # | Peça | Hook ajustado | Redes | Horário sugerido | Status |
 |---|---|---|---|---|---|
-| 1 | C001 (carrossel) "+R$ 834 por mês" | "O mercado esperava Selic de 12,25% no fim de 2026. Fechou em 13,75%." | IG (FB e LinkedIn quando conectados no Metricool) | 12/12 (sáb), 10h | TEXTO APROVADO pelo Felipe em 11/12 ("sim"). Arte em produção no Canva, aguarda ok da arte para agendar |
+| 1 | C001 (carrossel) "+R$ 834 por mês" | "O mercado esperava Selic de 12,25% no fim de 2026. Fechou em 13,75%." | IG (FB e LinkedIn quando conectados no Metricool) | 12/12 (sáb), 10h | TEXTO APROVADO pelo Felipe em 11/12 ("sim"). Arte v3 pronta no Canva (DAHdb0kopcM, https://canva.link/hoppxa08jmm5v73): paleta oficial azul e prata, Marcellus + Hanken Grotesk, CTA PLANILHA. Aguarda ok da arte para agendar |
 | 2 | R004 (vídeo) "Não compare taxa. Compare CET" | "Juro parado em 13,75% até 2027: o que muda é qual banco você escolhe." | IG, TikTok, Shorts | Só depois de gravado | AGUARDANDO GRAVAÇÃO |
 
 ### Legenda C001 (Instagram)
