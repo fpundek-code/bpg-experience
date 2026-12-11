@@ -26,7 +26,7 @@ Fonte: CSS do site grupobpg.com.br, lido em 11/12/2026. Paleta e fontes oficiais
 7. Numeração discreta da lâmina (1/6) no topo direito.
 
 ## CTA de comentário (última lâmina de todo carrossel)
-Formato: "Comente **PALAVRA** que eu te mando [entregável]." Palavra curta, em caixa alta, em prata.
+Formato: "Comente **PALAVRA** e nós te mandamos [entregável]." Voz institucional (Grupo BPG), nunca "eu te mando" em peça da marca. Palavra curta, em caixa alta, em prata.
 Exemplos: PLANILHA (simulação), MAPA (bairros), LISTA (checklist), CET (comparativo de bancos).
 Quem comentar recebe o entregável no direct. Abaixo do CTA, menor: "Grupo BPG".
 

@@ -14,7 +14,7 @@
 | 2 | R004 (vídeo) "Não compare taxa. Compare CET" | "Juro parado em 13,75% até 2027: o que muda é qual banco você escolhe." | IG, TikTok, Shorts | Só depois de gravado | AGUARDANDO GRAVAÇÃO |
 
 ### Legenda C001 (Instagram)
-Em janeiro, o mercado projetava a Selic em 12,25% no fim de 2026. Na última reunião do ano, em 09/12, o Copom manteve 13,75% e não deu data para voltar a cortar. Quem está esperando o financiamento baratear para comprar precisa fazer a conta com a taxa de hoje, não com a esperada. Este carrossel mostra o tamanho da diferença: mesmo valor, mesmo prazo, R$ 834 a mais por mês entre 11,99% e 15% ao ano. Simulação simples, sem TR, seguro e tarifa. Selic: Seu Dinheiro e Forbes, 09/12/2026. Taxas dos bancos: g1, 30/10/2026. Comente PLANILHA que eu te mando a simulação com o seu valor. CRECI 12025-J. #portobelo #imoveisportobelo #financiamentoimobiliario
+Em janeiro, o mercado projetava a Selic em 12,25% no fim de 2026. Na última reunião do ano, em 09/12, o Copom manteve 13,75% e não deu data para voltar a cortar. Quem está esperando o financiamento baratear para comprar precisa fazer a conta com a taxa de hoje, não com a esperada. Este carrossel mostra o tamanho da diferença: mesmo valor, mesmo prazo, R$ 834 a mais por mês entre 11,99% e 15% ao ano. Simulação simples, sem TR, seguro e tarifa. Selic: Seu Dinheiro e Forbes, 09/12/2026. Taxas dos bancos: g1, 30/10/2026. Comente PLANILHA e nós te mandamos a simulação com o seu valor. CRECI 12025-J. #portobelo #imoveisportobelo #financiamentoimobiliario
 
 ### Compliance
 - Números com fonte e data. Sem promessa de rentabilidade. C001 ainda sem arte.

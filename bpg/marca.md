@@ -27,6 +27,10 @@ Origem provável do público: Curitiba, interior do PR e SC, Porto Alegre, São 
 
 A BPG não vende apartamento. Vende **decisão patrimonial bem feita em Porto Belo**. Somos quem separa produto bom de produto bem vendido.
 
+**Regras de voz e foco (Felipe, 11/12/2026):**
+- Peças e legendas da marca falam como instituição: "nós", "o Grupo BPG". Nunca "eu te mando". Vídeo gravado pelo Felipe pode usar a voz dele.
+- Imóvel na planta é o carro-chefe e aparece sempre como a melhor forma de comprar, nunca como risco. Cuidados (crédito, documentos, distrato) entram como "como comprar na planta do jeito certo, com a BPG do lado", não como alerta contra a planta. Sem prometer valorização ou retorno.
+
 Pilares de conteúdo:
 
 1. **Mercado em números:** preço por m², valorização, VGV, comparação Porto Belo x Itapema x BC. Sempre com fonte.
