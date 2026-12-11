@@ -1362,9 +1362,9 @@ Padrão visual até a identidade da BPG ser confirmada: fundo neutro claro, núm
 1. Capa: "+R$ 834 por mês" / "o mesmo financiamento, antes e depois da alta de outubro". Rodapé: "Simulação ilustrativa. Fontes na lâmina 2."
 2. "O que mudou": Bradesco 11,99% para 15% + TR (26/10) | Itaú mínima 12,95% (29/10) | Santander a partir de 12,49% (30/10). Rodapé: "Fonte: g1, 30/10/2026."
 3. "A conta": R$ 400 mil, 360 meses, Price. 11,99% = R$ 3.924 | 12,49% = R$ 4.061 | 12,95% = R$ 4.188 | 15% = R$ 4.758. Rodapé: "Simulação ilustrativa. Taxa anual efetiva. Não inclui TR, seguros e tarifas."
-4. "E a Caixa?": "Estuda reajuste. Ainda não anunciou." Rodapé: "Fonte: InfoMoney, 13/11/2026."
+4. "E a Selic?": "13,75%. O Copom manteve a taxa em 09/12 e não deu data para voltar a cortar." Rodapé: "Fonte: Seu Dinheiro e Forbes, 09/12/2026." (atualizado em 11/12)
 5. "Quem comprou na planta": "A taxa que vale é a do dia da entrega, não a do contrato."
-6. CTA: "Simule em 3 bancos. Compare o CET. Peça análise de crédito antes da chave." / "Quer a planilha? Chame a BPG no direct."
+6. CTA: "Simule em 3 bancos. Compare o CET. Peça análise de crédito antes da chave." / "Comente PLANILHA que eu te mando a simulação com o seu valor."
 
 **Legendas**
 - **Instagram:** Simulação com taxas de outubro para um financiamento de R$ 400 mil em 30 anos. A diferença entre a taxa antiga e a nova do Bradesco é de R$ 834 por mês, antes de TR, seguros e tarifas. Para quem compra na planta, o ponto é o prazo: a taxa que vai valer é a da entrega. Fontes: g1 (30/10/2026) e InfoMoney (13/11/2026). #portobelo #imoveisportobelo #financiamentoimobiliario #imovelnaplanta

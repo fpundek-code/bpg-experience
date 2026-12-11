@@ -61,4 +61,4 @@ Qualquer conteúdo sobre esses empreendimentos é **peça de oferta**: CRECI, "p
 
 ## Identidade visual
 
-**[CONFIRMAR]** logo, cores, fontes. Enquanto não vier, os agentes usam um padrão neutro e sóbrio.
+Definida em `bpg/identidade-visual.md` (paleta e fontes do site, 11/12/2026). Todo carrossel segue esse arquivo.
